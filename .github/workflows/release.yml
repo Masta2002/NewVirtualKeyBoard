@@ -38,11 +38,11 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
 
@@ -106,10 +106,22 @@ jobs:
             echo
             sed -n '/^description="/,/^"$/p' installer.sh | sed '1d;$d' | sed '/^What is NEW/d;/^$/d'
             echo
+            # the attached files with size and their own download counter
+            echo "| File | Size | Downloads |"
+            echo "|---|---|---|"
+            for f in dist/*; do
+              n=$(basename "$f")
+              [ "$n" = SHA256SUMS ] && continue
+              size=$(stat -c %s "$f" | awk '{printf "%.0f kB", $1 / 1000}')
+              echo "| [\`$n\`](https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION/$n) | $size | ![downloads](https://img.shields.io/github/downloads/$GITHUB_REPOSITORY/v$VERSION/$n?label=&color=blue&style=flat-square) |"
+            done
+            echo
+            echo '`SHA256SUMS` has the SHA-256 checksums of the files: `sha256sum /tmp/<file>` on the box must show the same as the line of that file.'
+            echo
             echo "### Install"
             echo '- OE images (openATV, OpenPLi, OpenViX, ...): copy the `.ipk` to `/tmp` and run `opkg install /tmp/<file>.ipk`'
             echo '- DreamOS: copy the `.deb` to `/tmp` and run `dpkg -i /tmp/<file>.deb`'
-            echo '- or online: `wget https://raw.githubusercontent.com/Masta2002/NewVirtualKeyBoard/main/installer.sh -O - | /bin/sh`'
+            echo "- or online: \`wget https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/installer.sh -O - | /bin/sh\`"
             echo
             echo "Restart enigma2, then choose the keyboard in Menu > System > NewVirtualKeyBoard setup."
             echo

@@ -1,3 +1,17 @@
-# shell scripts run on the box via "wget ... | sh" - keep them LF in the
-# repository and in every checkout (also on Windows with core.autocrlf)
+# Text files are stored with Linux line endings (LF) and checked out with LF,
+# also on Windows (core.autocrlf): the plugin runs on Linux receivers, where a
+# CRLF breaks the shell scripts ("wget ... | sh") and makes diffs of a whole
+# file. hygiene.yml checks it, normalize.yml fixes what came in past it.
+* text=auto eol=lf
 *.sh text eol=lf
+
+# binary files: never converted
+*.png binary
+*.jpg binary
+*.gif binary
+*.mo binary
+*.zip binary
+*.ipk binary
+*.deb binary
+# keyboard layouts: UTF-16 text, kept byte for byte
+*.kle binary

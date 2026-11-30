@@ -1,13 +1,13 @@
 #!/bin/sh
-##setup command=wget https://raw.githubusercontent.com/Masta2002/NewVirtualKeyBoard/main/installer.sh -O - | /bin/sh
+##setup command=wget https://raw.githubusercontent.com/oe-mirrors/NewVirtualKeyBoard/main/installer.sh -O - | /bin/sh
 ###########
-version="14.04"
+version="15.0"
 description="
 What is NEW :
-- an old copy of the keyboard screen in the image skin (before 13.9) is
-  ignored: it made Caps too wide for its frame and marked the wrong key
-- correct messages after the install, also for ipk and deb
-Older changes: github.com/Masta2002/NewVirtualKeyBoard/releases
+- new home: github.com/oe-mirrors/NewVirtualKeyBoard - the update check,
+  the installer and the language downloads use it from now on
+- 14.0 and 14.1 of fairbird are part of it (their fixes were in 14.01-14.04)
+Older changes: github.com/oe-mirrors/NewVirtualKeyBoard/releases
 "
 
 PLUGINPATH=/usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard
@@ -18,7 +18,7 @@ echo " ** Download and install NewVirtualKeyBoard ** "
 rm -rf "$WORKDIR"
 mkdir -p "$WORKDIR"
 cd "$WORKDIR" || exit 1
-if ! wget -q "https://github.com/Masta2002/NewVirtualKeyBoard/archive/refs/heads/main.tar.gz" -O main.tar.gz \
+if ! wget -q "https://github.com/oe-mirrors/NewVirtualKeyBoard/archive/refs/heads/main.tar.gz" -O main.tar.gz \
    || ! tar -xzf main.tar.gz \
    || [ ! -f "NewVirtualKeyBoard-main$PLUGINPATH/VirtualKeyBoard.py" ]; then
 	echo "Download failed .. nothing was changed"
@@ -79,7 +79,7 @@ else
 fi
 bannerLine ""
 bannerLine "By SamSamSam (E2iPlayer), mfaraj57, RAED (fairbird) and contributors"
-bannerLine "Updates and help: https://github.com/Masta2002/NewVirtualKeyBoard"
+bannerLine "Updates and help: https://github.com/oe-mirrors/NewVirtualKeyBoard"
 bannerLine ""
 bannerLine "enigma2 restarts now."
 echo "###########################################################################"

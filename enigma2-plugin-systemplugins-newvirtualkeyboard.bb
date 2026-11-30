@@ -4,7 +4,7 @@ MAINTAINER = "RAED - fairbird"
 LICENSE = "GPL-3.0-only"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/GPL-3.0-only;md5=c79ff39f19dfec6d293b95dea7b07891"
 
-SRC_URI = "git://github.com/Masta2002/NewVirtualKeyBoard;protocol=https;branch=main"
+SRC_URI = "git://github.com/oe-mirrors/NewVirtualKeyBoard;protocol=https;branch=main"
 SRCREV = "${AUTOREV}"
 S = "${WORKDIR}/git"
 

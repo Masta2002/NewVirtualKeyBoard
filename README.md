@@ -1,37 +1,98 @@
-# <p align="center">NewVirtualKeyBoard for Enigma2 (E²)</p>
-# <p align="center">![GitHub repo size](https://img.shields.io/github/repo-size/Masta2002/NewVirtualKeyBoard.svg) [![Visitors](https://api.visitorbadge.io/api/daily?path=https://github.com/Masta2002/NewVirtualKeyBoard&label=Visitors%20Today&countColor=blue&style=flat)](https://visitorbadge.io/status?path=https://github.com/Masta2002/NewVirtualKeyBoard)</p>
+<h1 align="center">NewVirtualKeyBoard</h1>
+<p align="center">⌨️ A replacement for the virtual keyboard of Enigma2 images, with all 218 Windows keyboard layouts, search suggestions and history - based on the E2iPlayer keyboard (thanks SSS), by mfaraj57 & RAED (fairbird)</p>
 
-⌨️ A replacement for the virtual keyboard of Enigma2 images, based on the
-E2iPlayer keyboard (thanks SSS). By mfaraj57 & RAED (fairbird).
+<p align="center">
+  <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard"><img alt="Repository size" src="https://img.shields.io/github/repo-size/oe-mirrors/NewVirtualKeyBoard.svg"></a>
+  <a href="https://visitorbadge.io/status?path=https://github.com/oe-mirrors/NewVirtualKeyBoard"><img alt="Views" src="https://api.visitorbadge.io/api/visitors?path=https://github.com/oe-mirrors/NewVirtualKeyBoard&label=Views&countColor=blue&style=flat"></a>
+</p>
 
 Made with a lot of 💞 for the Enigma2 community.
 
 ---
 
 ## 📊 Github status
-[![checks](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/checks.yml/badge.svg)](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/checks.yml)
-[![release](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/release.yml/badge.svg)](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/release.yml)
-[![buildbot](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/buildbot.yml/badge.svg)](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/buildbot.yml)
-[![translations](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/translations.yml/badge.svg)](https://github.com/Masta2002/NewVirtualKeyBoard/actions/workflows/translations.yml)
 
-[![Plugin Version](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2FMasta2002%2FNewVirtualKeyBoard%2Fmain%2Fusr%2Flib%2Fenigma2%2Fpython%2FPlugins%2FSystemPlugins%2FNewVirtualKeyBoard%2Fversion&search=version%3D(.%2B)&replace=%241&label=Version&color=darkviolet)](https://github.com/Masta2002/NewVirtualKeyBoard/blob/main/usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard/version)
-[![Latest Release](https://img.shields.io/github/v/release/Masta2002/NewVirtualKeyBoard?label=Latest%20Release&color=darkviolet)](https://github.com/Masta2002/NewVirtualKeyBoard/releases/latest)
-[![Release date](https://img.shields.io/github/release-date/Masta2002/NewVirtualKeyBoard?label=From&color=darkviolet)](https://github.com/Masta2002/NewVirtualKeyBoard/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Masta2002/NewVirtualKeyBoard/total.svg?label=Downloads)](https://github.com/Masta2002/NewVirtualKeyBoard/releases)
-[![Github last commit](https://img.shields.io/github/last-commit/Masta2002/NewVirtualKeyBoard)](https://github.com/Masta2002/NewVirtualKeyBoard/commits)
-[![GitHub Activity](https://img.shields.io/github/commit-activity/y/Masta2002/NewVirtualKeyBoard.svg?label=commits)](https://github.com/Masta2002/NewVirtualKeyBoard/commits)
+<div align="center">
+<table>
+  <tr>
+    <td><b>🏗️ Build</b></td>
+    <td>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/checks.yml/badge.svg"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/release.yml"><img alt="Release" src="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/release.yml/badge.svg"></a>
+      <br>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/ruff.yml"><img alt="Ruff" src="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/ruff.yml/badge.svg"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/hygiene.yml"><img alt="Hygiene" src="https://github.com/oe-mirrors/NewVirtualKeyBoard/actions/workflows/hygiene.yml/badge.svg"></a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🔍 Code quality</b></td>
+    <td>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Quality Gate" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=alert_status"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Reliability" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=reliability_rating"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Security" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=security_rating"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Maintainability" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=sqale_rating"></a>
+      <br>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Bugs" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=bugs"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Vulnerabilities" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=vulnerabilities"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Code smells" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=code_smells"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Lines of code" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=ncloc"></a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>📦 Releases</b></td>
+    <td>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/blob/main/usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard/version"><img alt="Plugin version" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Foe-mirrors%2FNewVirtualKeyBoard%2Fmain%2Fusr%2Flib%2Fenigma2%2Fpython%2FPlugins%2FSystemPlugins%2FNewVirtualKeyBoard%2Fversion&search=version%3D(.%2B)&replace=%241&label=Version&color=darkviolet"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/oe-mirrors/NewVirtualKeyBoard?label=Latest%20Release&color=darkviolet"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/releases/latest"><img alt="Release date" src="https://img.shields.io/github/release-date/oe-mirrors/NewVirtualKeyBoard?label=From&color=darkviolet"></a>
+      <br>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/oe-mirrors/NewVirtualKeyBoard/total.svg?label=Downloads"></a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>📈 Activity</b></td>
+    <td>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/oe-mirrors/NewVirtualKeyBoard"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/commits"><img alt="Commits per year" src="https://img.shields.io/github/commit-activity/y/oe-mirrors/NewVirtualKeyBoard.svg?label=commits%2Fyear"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/oe-mirrors/NewVirtualKeyBoard?style=flat"></a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🤝 Community</b></td>
+    <td>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/oe-mirrors/NewVirtualKeyBoard?style=flat"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/forks"><img alt="Forks" src="https://img.shields.io/github/forks/oe-mirrors/NewVirtualKeyBoard?style=flat"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/issues"><img alt="Issues" src="https://img.shields.io/github/issues/oe-mirrors/NewVirtualKeyBoard?color=blue&style=flat"></a>
+      <a href="https://github.com/oe-mirrors/NewVirtualKeyBoard/pulls"><img alt="Pull requests welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat"></a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🧾 Project</b></td>
+    <td>
+      <a href="#-license"><img alt="License GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-blue.svg"></a>
+      <img alt="Python 2.7 and 3.9-3.14" src="https://img.shields.io/badge/Python-2.7%20%7C%203.9--3.14-darkviolet.svg?style=flat">
+      <img alt="Platform Enigma2" src="https://img.shields.io/badge/Platform-Enigma2-orange.svg">
+      <br>
+      <img alt="Images" src="https://img.shields.io/badge/Images-openATV%20%7C%20OpenPLi%20%7C%20OpenViX%20%7C%20VTi%20%7C%20DreamOS-orange.svg">
+      <img alt="Skins HD, FHD, WQHD" src="https://img.shields.io/badge/Skin-HD%20%7C%20FHD%20%7C%20WQHD-orange.svg">
+      <br>
+      <img alt="218 keyboard layouts" src="https://img.shields.io/badge/Keyboard%20layouts-218-brightgreen.svg">
+      <a href="usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard/locale"><img alt="22 translations" src="https://img.shields.io/badge/Translations-22-brightgreen.svg"></a>
+    </td>
+  </tr>
+</table>
+</div>
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-2.7%20%7C%203.9--3.14-darkviolet.svg?style=flat)](https://python.org)
-![Platform](https://img.shields.io/badge/Platform-Enigma2-orange.svg)
-![Images](https://img.shields.io/badge/Images-openATV%20%7C%20OpenPLi%20%7C%20OpenViX%20%7C%20VTi%20%7C%20DreamOS-orange.svg)
-![Resolution](https://img.shields.io/badge/Skin-HD%20%7C%20FHD%20%7C%20WQHD-orange.svg)
-![Layouts](https://img.shields.io/badge/Keyboard%20layouts-218-brightgreen.svg)
-[![Translations](https://img.shields.io/badge/Translations-22-brightgreen.svg)](usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard/locale)
-[![GitHub stars](https://img.shields.io/github/stars/Masta2002/NewVirtualKeyBoard?style=flat)](https://github.com/Masta2002/NewVirtualKeyBoard/stargazers)
-[![Pull Requests Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](https://github.com/Masta2002/NewVirtualKeyBoard/pulls)
-[![Issues](https://img.shields.io/github/issues/Masta2002/NewVirtualKeyBoard?color=blue&style=flat)](https://github.com/Masta2002/NewVirtualKeyBoard/issues)
-[![Forks](https://img.shields.io/github/forks/Masta2002/NewVirtualKeyBoard?style=flat)](https://github.com/Masta2002/NewVirtualKeyBoard/forks)
+---
+
+## 📑 Contents
+
+- [Installation](#-installation)
+- [Features](#-features)
+- [Remote control keys](#-remote-control-keys)
+- [Translations](#-translations)
+- [Development](#%EF%B8%8F-development)
+- [Credits](#-credits)
+- [License](#-license)
 
 ---
 
@@ -39,10 +100,10 @@ Made with a lot of 💞 for the Enigma2 community.
 
 🌐 Online from telnet / SSH:
 ```
-wget https://raw.githubusercontent.com/Masta2002/NewVirtualKeyBoard/main/installer.sh -O - | /bin/sh
+wget https://raw.githubusercontent.com/oe-mirrors/NewVirtualKeyBoard/main/installer.sh -O - | /bin/sh
 ```
 
-📥 Or with a package from the [latest release](https://github.com/Masta2002/NewVirtualKeyBoard/releases/latest):
+📥 Or with a package from the [latest release](https://github.com/oe-mirrors/NewVirtualKeyBoard/releases/latest):
 
 | Image | File | Command |
 |---|---|---|
@@ -53,6 +114,10 @@ wget https://raw.githubusercontent.com/Masta2002/NewVirtualKeyBoard/main/install
 🔄 Restart enigma2, then choose the keyboard in **Menu > System > NewVirtualKeyBoard setup**
 (Text input method: New Virtual Keyboard). Removing the package puts the
 image's own keyboard back.
+
+🏗️ Image builders: [`enigma2-plugin-systemplugins-newvirtualkeyboard.bb`](enigma2-plugin-systemplugins-newvirtualkeyboard.bb)
+builds the package from this repository; the package version comes from the
+release tag (`inherit gittag`).
 
 ---
 
@@ -111,16 +176,21 @@ edit the `.po` of their language.
 
 ## 🛠️ Development
 
-- 🧪 `tests/test_keyboard.py` tests the plugin with stubbed enigma2 modules,
-  on Python 2.7 and 3: `python tests/test_keyboard.py 1920` (also `1280`,
-  `2560`; `--net` queries the real suggestion services)
-- ✅ every push runs the **checks** workflow: compile on Python 2.7 and
-  3.9-3.14, the test for HD / FHD / WQHD, ruff, and the ipk / deb / zip
-  packages
-- 🏷️ a new version in `usr/.../NewVirtualKeyBoard/version` on main starts the
-  **release** workflow: packages and a GitHub release
-- 🤖 `CI/` holds the cleanup bot (chmod, dos2unix, autopep8) and the package
-  builder
+`tests/test_keyboard.py` tests the plugin with stubbed enigma2 modules, on
+Python 2.7 and 3: `python tests/test_keyboard.py 1920` (also `1280`, `2560`;
+`--net` queries the real suggestion services).
+
+| Workflow | What |
+|---|---|
+| [Checks](.github/workflows/checks.yml) | compile on Python 2.7 and 3.9-3.14, the logic test for HD / FHD / WQHD, the ipk / deb / zip packages (checked with dpkg, downloadable from the run) |
+| [Ruff](.github/workflows/ruff.yml) | gate: errors that break the plugin at runtime (`ruff.toml`); advisory: bug-focused rules and pyflakes; the tools pinned with hashes |
+| [Hygiene](.github/workflows/hygiene.yml) / [Normalize](.github/workflows/normalize.yml) | LF line ends, file modes, whitespace of the changed lines; Normalize fixes them on `main` by itself |
+| [SonarCloud](.github/workflows/sonarcloud.yml) | code quality (runs once the Sonar settings of the repository are set) |
+| [Release](.github/workflows/release.yml) | a new version in `usr/.../NewVirtualKeyBoard/version` on `main`: tag `v<version>`, ipk / deb / zip, `SHA256SUMS` and the release text with the download counter of each file |
+| [Update translation templates](.github/workflows/translations.yml) | by hand: `.pot` / `.po` / `.mo`, as a pull request |
+
+Dependabot keeps the actions and the lint tools up to date. See
+[CONTRIBUTING](CONTRIBUTING.md) for the rules.
 
 ---
 
@@ -129,8 +199,29 @@ edit the `.po` of their language.
 Original code SamSamSam (E2iPlayer). Contributors: mfaraj57 and RAED
 (fairbird), madmax88 and the linuxsat-support forum. Skin and amends:
 KiddaC. Ideas: giorbak and urie; Greek translation: giorbak; Polish
-translation: Adam Farmer. Flags partly from
+translation: Adam Farmer and endriu432. Flags partly from
 [flag-icons](https://github.com/lipis/flag-icons) (MIT, see
 `skins/FLAGS-LICENSE.txt`).
 
-📜 Licensed under the GNU GPL v3, see [LICENSE](LICENSE).
+---
+
+## 📜 License
+
+GNU General Public License version 3, see [LICENSE](LICENSE).
+
+See also [CONTRIBUTING](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+---
+
+⭐️ If you find this plugin useful, please give it a star on GitHub!
+Thanks! ❤️ 💞 💖 ❤️‍🔥 💗
+
+<p align="center"><img alt="NewVirtualKeyBoard logo" src="usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard/images/plugin-icon.png"></p>
+
+---
+
+<p align="center">
+  Powered 💡 by <a href="https://www.opena.tv">openATV Team</a>
+</p>
+
+README Last Modified: 2026-11-30

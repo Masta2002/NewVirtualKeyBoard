@@ -122,7 +122,7 @@ def main():
         'Section: extra',
         'Priority: optional',
         'Maintainer: RAED - fairbird <rrrr53@hotmail.com>',
-        'Homepage: https://github.com/Masta2002/NewVirtualKeyBoard',
+        'Homepage: https://github.com/oe-mirrors/NewVirtualKeyBoard',
         'Installed-Size: %d' % installed_kb,
         'Description: ' + desc[0],
     ] + desc[1:]) + '\n'

@@ -1,6 +1,15 @@
+# packages of CI/build_packages.py
 dist/
+
+# Python
+__pycache__/
 *.pyc
 *.pyo
+.ruff_cache/
+
+# compiled translations ship with the plugin (the installer copies usr/ as
+# is), other .mo files are build output
 *.mo
-# compiled translations ship with the plugin (the installer copies usr/ as is)
 !usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard/locale/*/LC_MESSAGES/*.mo
+
+.DS_Store
