@@ -27,15 +27,15 @@ Made with a lot of 💞 for the Enigma2 community.
   <tr>
     <td><b>🔍 Code quality</b></td>
     <td>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Quality Gate" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=alert_status"></a>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Reliability" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=reliability_rating"></a>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Security" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=security_rating"></a>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Maintainability" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=sqale_rating"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Quality Gate" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=alert_status"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Reliability" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=reliability_rating"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Security" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=security_rating"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Maintainability" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=sqale_rating"></a>
       <br>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Bugs" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=bugs"></a>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Vulnerabilities" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=vulnerabilities"></a>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Code smells" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=code_smells"></a>
-      <a href="https://sonarcloud.io/summary/new_code?id=Masta2002_NewVirtualKeyBoard"><img alt="Lines of code" src="https://sonarcloud.io/api/project_badges/measure?project=Masta2002_NewVirtualKeyBoard&metric=ncloc"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Bugs" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=bugs"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Vulnerabilities" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=vulnerabilities"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Code smells" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=code_smells"></a>
+      <a href="https://sonarcloud.io/summary/new_code?id=oe-mirrors_NewVirtualKeyBoard"><img alt="Lines of code" src="https://sonarcloud.io/api/project_badges/measure?project=oe-mirrors_NewVirtualKeyBoard&metric=ncloc"></a>
     </td>
   </tr>
   <tr>
