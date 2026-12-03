@@ -483,6 +483,12 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
         self.currentKeyId = KEY_TEXT
 
         self['actions'] = self.getActionMap()
+        # PREVIOUS / NEXT with a higher priority: openATV and VTi also bind
+        # these keys to deleteBackward / deleteForward in InputBoxActions
+        self['panelActions'] = ActionMap(['NVKActions'], {
+            'vk_prevpanel': self.togglesfocusBack,
+            'vk_nextpanel': self.togglesfocus,
+        }, -3)
         self['header'] = Label(' ')
         self['text'] = TextInput(text=text, maxSize=maxSize, visible_width=visible_width, type=type)
         self['flag'] = PixmapWidget()
@@ -542,8 +548,6 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
             'pageDown': self.clearText,
             'menu': self.showSettings,
             'vk_help': self.showHelp,
-            'vk_prevpanel': self.togglesfocusBack,
-            'vk_nextpanel': self.togglesfocus,
             'vk_space': self.insertSpace,
             'vk_cleartext': self.clearText,
             'vk_language': self.switchinstalledvklayout,

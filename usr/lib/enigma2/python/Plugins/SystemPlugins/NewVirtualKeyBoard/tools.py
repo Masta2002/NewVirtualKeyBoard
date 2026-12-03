@@ -253,6 +253,10 @@ class AsciiKeyboardMode(object):
 
     def initAsciiKeyboardMode(self):
         self.prevKeyboardMode = None
+        # VTi (no onExecEnd): in ASCII mode the remote's LEFT also arrives as
+        # a typed character and jumps to the text field - leave the mode alone
+        if not hasattr(self, 'onExecEnd'):
+            return
         self.onExecBegin.append(self.setAsciiKeyboardMode)
         self.onExecEnd.append(self.restoreKeyboardMode)
 

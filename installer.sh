@@ -1,12 +1,12 @@
 #!/bin/sh
 ##setup command=wget https://raw.githubusercontent.com/oe-mirrors/NewVirtualKeyBoard/main/installer.sh -O - | /bin/sh
 ###########
-version="15.0"
+version="15.01"
 description="
 What is NEW :
-- new home: github.com/oe-mirrors/NewVirtualKeyBoard - the update check,
-  the installer and the language downloads use it from now on
-- 14.0 and 14.1 of fairbird are part of it (their fixes were in 14.01-14.04)
+- VTi 16: opening the keyboard no longer crashes enigma2, LEFT stays on
+  the keys
+- openATV and VTi: PREVIOUS / NEXT switch the panels again
 Older changes: github.com/oe-mirrors/NewVirtualKeyBoard/releases
 "
 
