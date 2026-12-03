@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-09-30 00:37+0200\n"
 "Last-Translator: Warder\n"
 "Language-Team: \n"
@@ -23,6 +23,14 @@ msgstr ""
 "Stiskněte OK nebo Exit pro ukončení!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "Staženo jazyků: %d"
 
@@ -30,8 +38,20 @@ msgstr "Staženo jazyků: %d"
 msgid "%d languages downloaded, %d failed"
 msgstr "Staženo jazyků: %d, neúspěšných: %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Zadávání textu jako na telefonu, když je vybráno vstupní pole"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Všechny jazyky jsou nainstalovány"
@@ -48,6 +68,9 @@ msgstr "Barva pozadí"
 msgid "Black"
 msgstr "Černá"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Modrá - Shift"
 
@@ -59,6 +82,10 @@ msgstr "Zrušit provádění?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Smazat"
@@ -75,8 +102,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "Výchozí"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "Smazat historii vyhledávání?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "Chcete ji nyní nainstalovat?"
@@ -92,11 +128,30 @@ msgstr "Stáhnout všechny chybějící jazyky (%d)?"
 msgid "Downloading language %d of %d ..."
 msgstr "Stahování jazyka %d z %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Povolit/Zakázat kontrolu online aktualizací"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -112,6 +167,9 @@ msgstr "Průběh provádění:"
 msgid "Exit"
 msgstr "Konec"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Zavřít bez převzetí textu"
 
@@ -121,8 +179,14 @@ msgstr "Stažení jazyka se nezdařilo, zkuste to později"
 msgid "Fast forward - Insert space"
 msgstr "Přetočit vpřed - Vložit mezeru"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Velikost písma (-10 až +30)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Zelená - Enter: potvrdit text a zavřít"
@@ -135,6 +199,9 @@ msgstr "Skrýt"
 
 msgid "Image virtual keyboard"
 msgstr "Virtuální klávesnice image"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - Zobrazit tuto obrazovku znovu"
@@ -164,6 +231,9 @@ msgstr "Vlevo / Vpravo na okraji klávesnice - Přepnout na návrhy nebo histori
 msgid "Loading the keyboard layout %s failed"
 msgstr "Načtení rozložení klávesnice %s se nezdařilo"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - Nastavení, instalace jazyků, vymazání historie vyhledávání"
 
@@ -178,6 +248,9 @@ msgstr "Nová virtuální klávesnice - Původní kód SamSamSam (e2iplayer). P�
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Nastavení Nové virtuální klávesnice"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Nová verze"
@@ -198,11 +271,17 @@ msgstr "Numerická klávesnice"
 msgid "Numeric keypad for numbers"
 msgstr "Numerická klávesnice pro čísla"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Napsat vybranou klávesu / převzít vybraný návrh nebo položku historie"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / ZELENÁ - potvrdit, EXIT - zrušit"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Přepínat mezi klávesnicí, návrhy a historií vyhledávání"
@@ -212,6 +291,9 @@ msgstr "Page Down - Vymazat zadaný text"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Vložit mezeru"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Stiskněte OK pro instalaci jazyka"
@@ -225,6 +307,9 @@ msgstr "Předchozí / Další - Přepínat mezi klávesnicí, návrhy a histori�
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Červená - Backspace / v historii vyhledávání: smazat položku"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Pamatovat si poslední hledání"
 
@@ -235,11 +320,23 @@ msgstr "Odebrat vše"
 msgid "Remove all %d installed languages?"
 msgstr "Odebrat všechny nainstalované jazyky (%d)?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "Restartovat GUI"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "Restartovat enigma2 pro načtení nových nastavení?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Přetočit zpět - Vymazat zadaný text"
@@ -253,8 +350,18 @@ msgstr "Uložit"
 msgid "Search history"
 msgstr "Historie vyhledávání"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Počet položek historie vyhledávání (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Poloprůhledné"
@@ -277,6 +384,15 @@ msgstr "Zobrazit historii vyhledávání"
 msgid "Show suggestions"
 msgstr "Zobrazit návrhy"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Návrhy"
 
@@ -298,8 +414,17 @@ msgstr "Metoda zadávání textu - klávesnice"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "Záloha klávesnice image chybí, Nová virtuální klávesnice zůstává aktivní."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Průhledné"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Virtuální klávesnice"
@@ -307,5 +432,29 @@ msgstr "Virtuální klávesnice"
 msgid "Yellow - AltGr"
 msgstr "Žlutá - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "je k dispozici"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

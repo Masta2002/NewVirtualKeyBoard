@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-10-09 18:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,6 +21,14 @@ msgstr ""
 "Tryck OK eller Exit för att avbryta!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "Nedladdade språk: %d"
 
@@ -28,8 +36,20 @@ msgstr "Nedladdade språk: %d"
 msgid "%d languages downloaded, %d failed"
 msgstr "Nedladdade språk: %d, misslyckade: %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Textinmatning som på en mobil, när inmatningsfältet är valt"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Alla språk är installerade"
@@ -46,6 +66,9 @@ msgstr "Bakgrundsfärg"
 msgid "Black"
 msgstr "Svart"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Blå - Shift"
 
@@ -57,6 +80,10 @@ msgstr "Avbryta körningen?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Rensa"
@@ -73,8 +100,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "Standard"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "Radera sökhistoriken?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "Vill du installera den nu?"
@@ -90,11 +126,30 @@ msgstr "Ladda ner alla saknade språk (%d)?"
 msgid "Downloading language %d of %d ..."
 msgstr "Laddar ner språk %d av %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Aktivera/inaktivera sökning efter onlineuppdateringar"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -110,6 +165,9 @@ msgstr "Körningens förlopp:"
 msgid "Exit"
 msgstr "Avsluta"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Stäng utan att använda texten"
 
@@ -119,8 +177,14 @@ msgstr "Det gick inte att ladda ner språket, försök igen senare"
 msgid "Fast forward - Insert space"
 msgstr "Spola framåt - Infoga mellanslag"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Teckenstorlek (-10 till +30)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Grön - Enter: bekräfta texten och stäng"
@@ -133,6 +197,9 @@ msgstr "Dölj"
 
 msgid "Image virtual keyboard"
 msgstr "Imagens virtuella tangentbord"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - Visa den här skärmen igen"
@@ -162,6 +229,9 @@ msgstr "Vänster / Höger vid tangentbordets kant - Byt till förslagen eller s�
 msgid "Loading the keyboard layout %s failed"
 msgstr "Det gick inte att läsa in tangentbordslayouten %s"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - Inställningar, installera språk, rensa sökhistoriken"
 
@@ -176,6 +246,9 @@ msgstr "Nytt virtuellt tangentbord - Originalkod SamSamSam (e2iplayer). Bidragsg
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Inställningar för Nytt virtuellt tangentbord"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Ny version"
@@ -196,11 +269,17 @@ msgstr "Numeriskt tangentbord"
 msgid "Numeric keypad for numbers"
 msgstr "Numeriskt tangentbord för sifferfält"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Skriv vald tangent / använd valt förslag eller historikpost"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / GRÖN - godkänn, EXIT - avbryt"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Växla mellan tangentbord, förslag och sökhistorik"
@@ -210,6 +289,9 @@ msgstr "Page Down - Rensa inmatad text"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Infoga mellanslag"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Tryck OK för att installera språket"
@@ -223,6 +305,9 @@ msgstr "Föregående / Nästa - Växla mellan tangentbord, förslag och sökhist
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Röd - Backsteg / i sökhistoriken: radera posten"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Kom ihåg senaste sökningen"
 
@@ -233,11 +318,23 @@ msgstr "Ta bort alla"
 msgid "Remove all %d installed languages?"
 msgstr "Ta bort alla installerade språk (%d)?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "Starta om GUI"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "Starta om enigma2 för att läsa in de nya inställningarna?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Spola bakåt - Rensa inmatad text"
@@ -251,8 +348,18 @@ msgstr "Spara"
 msgid "Search history"
 msgstr "Sökhistorik"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Poster i sökhistoriken (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Halvgenomskinlig"
@@ -275,6 +382,15 @@ msgstr "Visa sökhistorik"
 msgid "Show suggestions"
 msgstr "Visa förslag"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Förslag"
 
@@ -296,8 +412,17 @@ msgstr "Textinmatningsmetod - tangentbord"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "Säkerhetskopian av imagens tangentbord saknas, Nytt virtuellt tangentbord förblir aktivt."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Genomskinlig"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Virtuellt tangentbord"
@@ -305,5 +430,29 @@ msgstr "Virtuellt tangentbord"
 msgid "Yellow - AltGr"
 msgstr "Gul - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "är tillgänglig"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

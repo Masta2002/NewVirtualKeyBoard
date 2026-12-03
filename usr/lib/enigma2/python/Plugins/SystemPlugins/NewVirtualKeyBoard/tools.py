@@ -219,6 +219,47 @@ def versionTuple(version):
         return None
 
 
+def getReorderOnReuseEnabled(path):
+    # whether SearchHistory.add() bumps a reused entry back to the top, or
+    # leaves the (sorted / manually ordered) position alone - a sidecar
+    # flag file next to the history file, so the editor can flip it per file
+    try:
+        with open(path + '.mru', 'rb') as f:
+            return f.read().strip() != b'0'
+    except (IOError, OSError):
+        return True
+
+
+def setReorderOnReuseEnabled(path, enabled):
+    try:
+        with open(path + '.mru', 'wb') as f:
+            f.write(b'1' if enabled else b'0')
+        return True
+    except (IOError, OSError) as e:
+        print('[NewVirtualKeyBoard] writing the sort-order flag failed: %s' % e)
+        return False
+
+
+def findT9JumpIndex(total, currentIdx, letter, getTitle):
+    # numeric-keypad "jump to the next entry starting with this letter",
+    # wrapping around the list starting just after currentIdx. getTitle(idx)
+    # returns the raw title for entry idx; returns -1 if nothing matches.
+    if total <= 0:
+        return -1
+    if currentIdx is None or currentIdx < 0:
+        currentIdx = -1
+    letter = letter.lower()
+    for offset in range(1, total + 1):
+        title = getTitle((currentIdx + offset) % total)
+        try:
+            title = title.lower()
+        except Exception:
+            title = str(title).lower()
+        if title.startswith(letter):
+            return (currentIdx + offset) % total
+    return -1
+
+
 def logdata(label='', data=None):
     try:
         with open(LOG_FILE, 'a') as f:

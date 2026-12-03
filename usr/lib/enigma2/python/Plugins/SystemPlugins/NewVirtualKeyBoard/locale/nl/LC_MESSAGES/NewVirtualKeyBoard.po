@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-10-09 18:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,6 +21,14 @@ msgstr ""
 "Druk op OK of Exit om af te breken!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "Talen gedownload: %d"
 
@@ -28,8 +36,20 @@ msgstr "Talen gedownload: %d"
 msgid "%d languages downloaded, %d failed"
 msgstr "Talen gedownload: %d, mislukt: %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Tekst invoeren zoals op een telefoon, als het invoerveld geselecteerd is"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Alle talen zijn geïnstalleerd"
@@ -46,6 +66,9 @@ msgstr "Achtergrondkleur"
 msgid "Black"
 msgstr "Zwart"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Blauw - Shift"
 
@@ -57,6 +80,10 @@ msgstr "Uitvoering annuleren?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Wis"
@@ -73,8 +100,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "Standaard"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "Zoekgeschiedenis verwijderen?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "Wilt u deze nu installeren?"
@@ -90,11 +126,30 @@ msgstr "Alle ontbrekende talen downloaden (%d)?"
 msgid "Downloading language %d of %d ..."
 msgstr "Taal %d van %d downloaden ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Online controle op updates in-/uitschakelen"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -110,6 +165,9 @@ msgstr "Voortgang van de uitvoering:"
 msgid "Exit"
 msgstr "Sluit"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Sluiten zonder de tekst over te nemen"
 
@@ -119,8 +177,14 @@ msgstr "Downloaden van de taal mislukt, probeer het later opnieuw"
 msgid "Fast forward - Insert space"
 msgstr "Vooruitspoelen - Spatie invoegen"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Lettergrootte (-10 tot +30)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Groen - Enter: tekst bevestigen en sluiten"
@@ -133,6 +197,9 @@ msgstr "Verberg"
 
 msgid "Image virtual keyboard"
 msgstr "Virtueel toetsenbord van het image"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - Dit scherm opnieuw tonen"
@@ -162,6 +229,9 @@ msgstr "Links / Rechts aan de rand van het toetsenbord - Naar de suggesties of d
 msgid "Loading the keyboard layout %s failed"
 msgstr "Laden van toetsenbordindeling %s mislukt"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - Instellingen, talen installeren, zoekgeschiedenis wissen"
 
@@ -176,6 +246,9 @@ msgstr "Nieuw Virtueel Toetsenbord - Originele code SamSamSam (e2iplayer). Bijdr
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Instellingen Nieuw Virtueel Toetsenbord"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Nieuwe versie"
@@ -196,11 +269,17 @@ msgstr "Numeriek toetsenblok"
 msgid "Numeric keypad for numbers"
 msgstr "Numeriek toetsenblok voor getallen"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Geselecteerde toets typen / geselecteerde suggestie of geschiedenisitem overnemen"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / GROEN - accepteren, EXIT - annuleren"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Wisselen tussen toetsenbord, suggesties en zoekgeschiedenis"
@@ -210,6 +289,9 @@ msgstr "Page Down - Ingevoerde tekst wissen"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Spatie invoegen"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Druk op OK om de taal te installeren"
@@ -223,6 +305,9 @@ msgstr "Vorige / Volgende - Wisselen tussen toetsenbord, suggesties en zoekgesch
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Rood - Backspace / in de zoekgeschiedenis: item verwijderen"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Laatste zoekopdracht onthouden"
 
@@ -233,11 +318,23 @@ msgstr "Alles verwijderen"
 msgid "Remove all %d installed languages?"
 msgstr "Alle geïnstalleerde talen verwijderen (%d)?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "GUI herstarten"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "enigma2 herstarten om de nieuwe instellingen te laden?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Terugspoelen - Ingevoerde tekst wissen"
@@ -251,8 +348,18 @@ msgstr "Opslaan"
 msgid "Search history"
 msgstr "Zoekgeschiedenis"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Items in zoekgeschiedenis (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Half transparant"
@@ -275,6 +382,15 @@ msgstr "Zoekgeschiedenis tonen"
 msgid "Show suggestions"
 msgstr "Suggesties tonen"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Suggesties"
 
@@ -296,8 +412,17 @@ msgstr "Tekstinvoermethode - toetsenbord"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "De back-up van het toetsenbord van het image ontbreekt, het Nieuw Virtueel Toetsenbord blijft actief."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Transparant"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Virtueel toetsenbord"
@@ -305,5 +430,29 @@ msgstr "Virtueel toetsenbord"
 msgid "Yellow - AltGr"
 msgstr "Geel - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "is beschikbaar"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

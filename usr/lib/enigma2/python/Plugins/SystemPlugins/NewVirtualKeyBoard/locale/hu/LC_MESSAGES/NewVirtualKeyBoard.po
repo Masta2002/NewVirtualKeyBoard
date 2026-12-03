@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-09-30 00:37+0200\n"
 "Last-Translator: Warder\n"
 "Language-Team: \n"
@@ -23,6 +23,14 @@ msgstr ""
 "Nyomja meg az OK vagy az Exit gombot a megszakításhoz!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "%d nyelv letöltve"
 
@@ -30,8 +38,20 @@ msgstr "%d nyelv letöltve"
 msgid "%d languages downloaded, %d failed"
 msgstr "%d nyelv letöltve, %d sikertelen"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Szövegbevitel mint a telefonon, ha a beviteli mező ki van választva"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Minden nyelv telepítve van"
@@ -48,6 +68,9 @@ msgstr "Háttérszín"
 msgid "Black"
 msgstr "Fekete"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Kék - Shift"
 
@@ -59,6 +82,10 @@ msgstr "Megszakítja a végrehajtást?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Töröl"
@@ -75,8 +102,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "Alapértelmezett"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "Törli a keresési előzményeket?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "Szeretné most telepíteni?"
@@ -92,11 +128,30 @@ msgstr "Letölti mind a(z) %d hiányzó nyelvet?"
 msgid "Downloading language %d of %d ..."
 msgstr "Nyelv letöltése: %d / %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Online frissítések ellenőrzésének engedélyezése/letiltása"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -112,6 +167,9 @@ msgstr "Végrehajtás állapota:"
 msgid "Exit"
 msgstr "Kilép"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Bezárás a szöveg átvétele nélkül"
 
@@ -121,8 +179,14 @@ msgstr "Nem sikerült letölteni a nyelvet, próbálja később"
 msgid "Fast forward - Insert space"
 msgstr "Előretekerés - Szóköz beszúrása"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Betűméret (-10 és +30 között)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Zöld - Enter: a szöveg jóváhagyása és bezárás"
@@ -135,6 +199,9 @@ msgstr "Elrejt"
 
 msgid "Image virtual keyboard"
 msgstr "Az image saját virtuális billentyűzete"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Infó - Képernyő újbóli megjelenítése"
@@ -164,6 +231,9 @@ msgstr "Bal / Jobb a billentyűzet szélén - Váltás a javaslatokra vagy a ker
 msgid "Loading the keyboard layout %s failed"
 msgstr "A(z) %s billentyűzetkiosztás betöltése sikertelen"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menü - Beállítások, nyelvek telepítése, keresési előzmények törlése"
 
@@ -178,6 +248,9 @@ msgstr "Új virtuális billentyűzet - Eredeti kód: SamSamSam (e2iplayer). Köz
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Új virtuális billentyűzet beállításai"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Új verzió"
@@ -198,11 +271,17 @@ msgstr "Numerikus billentyűzet"
 msgid "Numeric keypad for numbers"
 msgstr "Numerikus billentyűzet számmezőkhöz"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - A kijelölt billentyű beírása / a kijelölt javaslat vagy előzmény átvétele"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / ZÖLD - elfogadás, EXIT - mégsem"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Váltás a billentyűzet, a javaslatok és a keresési előzmények között"
@@ -212,6 +291,9 @@ msgstr "Page Down - Bevitt szöveg törlése"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Szóköz beszúrása"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Nyomja meg az OK gombot a nyelv telepítéséhez"
@@ -225,6 +307,9 @@ msgstr "Előző / Következő - Váltás a billentyűzet, a javaslatok és a ker
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Piros - Visszatörlés / a keresési előzményekben: a bejegyzés törlése"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Utolsó keresés megjegyzése"
 
@@ -235,11 +320,23 @@ msgstr "Összes eltávolítása"
 msgid "Remove all %d installed languages?"
 msgstr "Eltávolítja mind a(z) %d telepített nyelvet?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "GUI újraindítása"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "Újraindítja az enigma2-t az új beállítások betöltéséhez?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Visszatekerés - Bevitt szöveg törlése"
@@ -253,8 +350,18 @@ msgstr "Mentés"
 msgid "Search history"
 msgstr "Keresési előzmények"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Keresési előzmények száma (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Félig átlátszó"
@@ -277,6 +384,15 @@ msgstr "Keresési előzmények megjelenítése"
 msgid "Show suggestions"
 msgstr "Javaslatok megjelenítése"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Javaslatok"
 
@@ -298,8 +414,17 @@ msgstr "Szövegbeviteli módszer - billentyűzet"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "Az image billentyűzetének biztonsági mentése hiányzik, az Új virtuális billentyűzet aktív marad."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Átlátszó"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Virtuális billentyűzet"
@@ -307,5 +432,29 @@ msgstr "Virtuális billentyűzet"
 msgid "Yellow - AltGr"
 msgstr "Sárga - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "elérhető"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

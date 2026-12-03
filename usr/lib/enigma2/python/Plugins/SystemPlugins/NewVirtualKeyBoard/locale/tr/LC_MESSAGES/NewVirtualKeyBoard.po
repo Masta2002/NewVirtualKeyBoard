@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-10-09 18:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,6 +21,14 @@ msgstr ""
 "İptal etmek için OK veya Exit tuşuna basın!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "İndirilen dil sayısı: %d"
 
@@ -28,8 +36,20 @@ msgstr "İndirilen dil sayısı: %d"
 msgid "%d languages downloaded, %d failed"
 msgstr "İndirilen dil sayısı: %d, başarısız: %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Giriş alanı seçiliyken telefondaki gibi metin girişi"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Tüm diller yüklü"
@@ -46,6 +66,9 @@ msgstr "Arka plan rengi"
 msgid "Black"
 msgstr "Siyah"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Mavi - Shift"
 
@@ -57,6 +80,10 @@ msgstr "İşlem iptal edilsin mi?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Sil"
@@ -73,8 +100,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "Varsayılan"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "Arama geçmişi silinsin mi?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "Şimdi yüklemek istiyor musunuz?"
@@ -90,11 +126,30 @@ msgstr "Eksik dillerin tümü indirilsin mi (%d)?"
 msgid "Downloading language %d of %d ..."
 msgstr "Dil indiriliyor: %d / %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Çevrimiçi güncelleme denetimini etkinleştir/devre dışı bırak"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -110,6 +165,9 @@ msgstr "İşlem durumu:"
 msgid "Exit"
 msgstr "Çıkış"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Metni almadan kapat"
 
@@ -119,8 +177,14 @@ msgstr "Dil indirilemedi, daha sonra tekrar deneyin"
 msgid "Fast forward - Insert space"
 msgstr "İleri sar - Boşluk ekle"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Yazı boyutu (-10 ile +30 arası)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Yeşil - Enter: metni onayla ve kapat"
@@ -133,6 +197,9 @@ msgstr "Gizle"
 
 msgid "Image virtual keyboard"
 msgstr "İmajın sanal klavyesi"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - Bu ekranı tekrar göster"
@@ -162,6 +229,9 @@ msgstr "Klavyenin kenarında Sol / Sağ - Önerilere veya arama geçmişine geç
 msgid "Loading the keyboard layout %s failed"
 msgstr "%s klavye düzeni yüklenemedi"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - Ayarlar, dil yükleme, arama geçmişini temizleme"
 
@@ -176,6 +246,9 @@ msgstr "Yeni Sanal Klavye - Orijinal kod: SamSamSam (e2iplayer). Katkıda buluna
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Yeni Sanal Klavye Ayarları"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Yeni sürüm"
@@ -196,11 +269,17 @@ msgstr "Sayısal tuş takımı"
 msgid "Numeric keypad for numbers"
 msgstr "Sayılar için sayısal tuş takımı"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Seçili tuşu yaz / seçili öneriyi veya geçmiş kaydını al"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / YEŞİL - onayla, EXIT - iptal"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Klavye, öneriler ve arama geçmişi arasında geçiş yap"
@@ -210,6 +289,9 @@ msgstr "Page Down - Girilen metni temizle"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Boşluk ekle"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Dili yüklemek için OK tuşuna basın"
@@ -223,6 +305,9 @@ msgstr "Önceki / Sonraki - Klavye, öneriler ve arama geçmişi arasında geçi
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Kırmızı - Geri sil / arama geçmişinde: kaydı sil"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Son aramayı hatırla"
 
@@ -233,11 +318,23 @@ msgstr "Tümünü kaldır"
 msgid "Remove all %d installed languages?"
 msgstr "Yüklü dillerin tümü kaldırılsın mı (%d)?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "GUI'yi yeniden başlat"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "Yeni ayarları yüklemek için enigma2 yeniden başlatılsın mı?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Geri sar - Girilen metni temizle"
@@ -251,8 +348,18 @@ msgstr "Kaydet"
 msgid "Search history"
 msgstr "Arama geçmişi"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Arama geçmişi kayıt sayısı (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Yarı saydam"
@@ -275,6 +382,15 @@ msgstr "Arama geçmişini göster"
 msgid "Show suggestions"
 msgstr "Önerileri göster"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Öneriler"
 
@@ -296,8 +412,17 @@ msgstr "Metin giriş yöntemi - klavye"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "İmaj klavyesinin yedeği bulunamadı, Yeni Sanal Klavye etkin kalıyor."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Saydam"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Sanal Klavye"
@@ -305,5 +430,29 @@ msgstr "Sanal Klavye"
 msgid "Yellow - AltGr"
 msgstr "Sarı - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "mevcut"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

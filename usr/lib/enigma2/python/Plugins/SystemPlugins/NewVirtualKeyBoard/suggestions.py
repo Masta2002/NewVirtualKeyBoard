@@ -8,7 +8,7 @@ import json
 import os
 import re
 
-from Plugins.SystemPlugins.NewVirtualKeyBoard.tools import PY3, setting, urlread
+from Plugins.SystemPlugins.NewVirtualKeyBoard.tools import PY3, getReorderOnReuseEnabled, setting, urlread
 
 if PY3:
     from urllib.parse import quote
@@ -168,9 +168,10 @@ class SearchHistory(object):
 
     def sortedFor(self, word):
         # entries starting with the typed text first, the others in their order
+        # (setting "historysort" off: always the saved order)
         entries = self.entries()
         word = (word or '').lower().strip()
-        if not word:
+        if not word or not setting('historysort', True):
             return entries
         matches, others = [], []
         for entry in entries:
@@ -181,7 +182,15 @@ class SearchHistory(object):
         text = (text or '').strip()
         if not text:
             return
-        entries = [text] + [entry for entry in self.entries() if entry != text]
+        entries = self.entries()
+        if text in entries:
+            if not getReorderOnReuseEnabled(self.path):
+                # order fixed (editor-sorted or manually reordered): a
+                # reused entry stays where it is instead of jumping to the top
+                return
+            entries = [text] + [entry for entry in entries if entry != text]
+        else:
+            entries = [text] + entries
         del entries[historyLimit():]
         self._write(entries)
 
@@ -194,6 +203,11 @@ class SearchHistory(object):
             self._write(entries)
         else:
             self.clear()
+
+    def replaceAll(self, entries):
+        # used by the search history editor to persist a sorted / manually
+        # reordered / edited list as a whole
+        self._write(list(entries))
 
     def _write(self, entries):
         try:

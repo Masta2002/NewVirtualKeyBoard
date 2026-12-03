@@ -7,6 +7,8 @@ What is NEW :
 - VTi 16: opening the keyboard no longer crashes enigma2, LEFT stays on
   the keys
 - openATV and VTi: PREVIOUS / NEXT switch the panels again
+- search history editor in the settings: delete, rename, add, sort,
+  fixed order, 0-9 jumps by letter (in the keyboard too)
 Older changes: github.com/oe-mirrors/NewVirtualKeyBoard/releases
 "
 
