@@ -34,6 +34,7 @@ config.NewVirtualKeyBoard.showinplugins = ConfigYesNo(default=True)
 config.NewVirtualKeyBoard.showsuggestion = ConfigYesNo(default=True)
 config.NewVirtualKeyBoard.suggestionsprovider = ConfigSelection(default='google', choices=SUGGESTION_PROVIDERS)
 config.NewVirtualKeyBoard.showhistory = ConfigYesNo(default=True)
+config.NewVirtualKeyBoard.historysort = ConfigYesNo(default=True)
 config.NewVirtualKeyBoard.rememberlast = ConfigYesNo(default=True)
 config.NewVirtualKeyBoard.historysize = ConfigInteger(default=100, limits=(1, 99999))
 # a selection instead of ConfigInteger: number keys can't type "-"
@@ -159,6 +160,7 @@ def settingRows():
         (_("Show suggestions") + ':', s.showsuggestion),
         (_("Suggestions provider") + ':', s.suggestionsprovider),
         (_("Show search history") + ':', s.showhistory),
+        (_("Sort search history while typing") + ':', s.historysort),
         (_("Search history entries (1-99999)") + ':', s.historysize),
         (_("Remember last search entry") + ':', s.rememberlast),
         (_("Text field alignment") + ':', s.textalign),
@@ -186,6 +188,7 @@ class nvKeyboardSetup(ConfigListScreen, Screen):
         # value-less rows that run something on OK
         self.actionInstallLanguage = ConfigNothing()
         self.actionClearHistory = ConfigNothing()
+        self.actionEditHistory = ConfigNothing()
         self.list = []
         ConfigListScreen.__init__(self, self.list, session=session, on_change=self.changedEntry)
         # "ok" goes to keyActionRow first; for the other rows it returns 0 and
@@ -237,7 +240,8 @@ class nvKeyboardSetup(ConfigListScreen, Screen):
     def createConfigList(self):
         # action rows (OK) on top, then all settings
         self.list = [getConfigListEntry(_("Install language") + ' ...', self.actionInstallLanguage),
-                     getConfigListEntry(_("Clear search history") + ' ...', self.actionClearHistory)]
+                     getConfigListEntry(_("Clear search history") + ' ...', self.actionClearHistory),
+                     getConfigListEntry(_("Edit search history") + ' ...', self.actionEditHistory)]
         for text, element in settingRows():
             if element is config.NewVirtualKeyBoard.suggestionsprovider and not config.NewVirtualKeyBoard.showsuggestion.value:
                 continue
@@ -251,6 +255,8 @@ class nvKeyboardSetup(ConfigListScreen, Screen):
             self.installLanguage()
         elif current and current[1] is self.actionClearHistory:
             self.clearHistory()
+        elif current and current[1] is self.actionEditHistory:
+            self.editHistory()
         else:
             return 0
 
@@ -326,6 +332,14 @@ class nvKeyboardSetup(ConfigListScreen, Screen):
             self.keyboard.clearSearchHistory()
         else:
             SearchHistory().clear()
+
+    def editHistory(self):
+        from Plugins.SystemPlugins.NewVirtualKeyBoard.historyeditor import SearchHistoryEditor
+        self.session.openWithCallback(self.editHistoryDone, SearchHistoryEditor, None, self.keyboard)
+
+    def editHistoryDone(self, result=None):
+        if self.keyboard is not None:
+            self.keyboard.reloadSearchHistory()
 
     # ---- online update ----------------------------------------------------------------
 

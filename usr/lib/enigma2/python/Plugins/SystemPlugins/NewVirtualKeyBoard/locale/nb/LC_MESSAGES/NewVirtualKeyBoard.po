@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-10-09 18:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,6 +21,14 @@ msgstr ""
 "Trykk OK eller Exit for å avbryte!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "Nedlastede språk: %d"
 
@@ -28,8 +36,20 @@ msgstr "Nedlastede språk: %d"
 msgid "%d languages downloaded, %d failed"
 msgstr "Nedlastede språk: %d, mislykkede: %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Tekstinntasting som på en mobil, når inndatafeltet er valgt"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Alle språk er installert"
@@ -46,6 +66,9 @@ msgstr "Bakgrunnsfarge"
 msgid "Black"
 msgstr "Svart"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Blå - Shift"
 
@@ -57,6 +80,10 @@ msgstr "Avbryte kjøringen?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Tøm"
@@ -73,8 +100,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "Standard"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "Slette søkehistorikken?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "Vil du installere den nå?"
@@ -90,11 +126,30 @@ msgstr "Laste ned alle manglende språk (%d)?"
 msgid "Downloading language %d of %d ..."
 msgstr "Laster ned språk %d av %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Slå på/av søk etter nettoppdateringer"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -110,6 +165,9 @@ msgstr "Kjøringens fremdrift:"
 msgid "Exit"
 msgstr "Avslutt"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Lukk uten å bruke teksten"
 
@@ -119,8 +177,14 @@ msgstr "Kunne ikke laste ned språket, prøv igjen senere"
 msgid "Fast forward - Insert space"
 msgstr "Spol fremover - Sett inn mellomrom"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Skriftstørrelse (-10 til +30)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Grønn - Enter: bekreft teksten og lukk"
@@ -133,6 +197,9 @@ msgstr "Skjul"
 
 msgid "Image virtual keyboard"
 msgstr "Imagets virtuelle tastatur"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - Vis dette skjermbildet igjen"
@@ -162,6 +229,9 @@ msgstr "Venstre / Høyre ved kanten av tastaturet - Bytt til forslagene eller s�
 msgid "Loading the keyboard layout %s failed"
 msgstr "Kunne ikke laste inn tastaturoppsettet %s"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - Innstillinger, installer språk, tøm søkehistorikken"
 
@@ -176,6 +246,9 @@ msgstr "Nytt virtuelt tastatur - Originalkode SamSamSam (e2iplayer). Bidragsyter
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Innstillinger for Nytt virtuelt tastatur"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Ny versjon"
@@ -196,11 +269,17 @@ msgstr "Numerisk tastatur"
 msgid "Numeric keypad for numbers"
 msgstr "Numerisk tastatur for tallfelt"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Skriv valgt tast / bruk valgt forslag eller historikkoppføring"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / GRØNN - godta, EXIT - avbryt"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Bytt mellom tastatur, forslag og søkehistorikk"
@@ -210,6 +289,9 @@ msgstr "Page Down - Tøm inntastet tekst"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Sett inn mellomrom"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Trykk OK for å installere språket"
@@ -223,6 +305,9 @@ msgstr "Forrige / Neste - Bytt mellom tastatur, forslag og søkehistorikk"
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Rød - Slett bakover / i søkehistorikken: slett oppføringen"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Husk siste søk"
 
@@ -233,11 +318,23 @@ msgstr "Fjern alle"
 msgid "Remove all %d installed languages?"
 msgstr "Fjerne alle installerte språk (%d)?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "Start GUI på nytt"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "Starte enigma2 på nytt for å laste inn de nye innstillingene?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Spol tilbake - Tøm inntastet tekst"
@@ -251,8 +348,18 @@ msgstr "Lagre"
 msgid "Search history"
 msgstr "Søkehistorikk"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Oppføringer i søkehistorikken (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Halvgjennomsiktig"
@@ -275,6 +382,15 @@ msgstr "Vis søkehistorikk"
 msgid "Show suggestions"
 msgstr "Vis forslag"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Forslag"
 
@@ -296,8 +412,17 @@ msgstr "Tekstinntastingsmetode - tastatur"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "Sikkerhetskopien av imagets tastatur mangler, Nytt virtuelt tastatur forblir aktivt."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Gjennomsiktig"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Virtuelt tastatur"
@@ -305,5 +430,29 @@ msgstr "Virtuelt tastatur"
 msgid "Yellow - AltGr"
 msgstr "Gul - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "er tilgjengelig"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

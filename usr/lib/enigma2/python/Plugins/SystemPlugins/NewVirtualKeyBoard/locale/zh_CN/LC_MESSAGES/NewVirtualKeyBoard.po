@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-09-30 00:37+0200\n"
 "Last-Translator: 中文翻译由DeepSeek-V3完成\n"
 "Language-Team: \n"
@@ -23,6 +23,14 @@ msgstr ""
 "按 OK 或 Exit 中止！"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "已下载 %d 种语言"
 
@@ -30,8 +38,20 @@ msgstr "已下载 %d 种语言"
 msgid "%d languages downloaded, %d failed"
 msgstr "已下载 %d 种语言，%d 种失败"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - 选中输入框时，像手机一样输入文字"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "所有语言均已安装"
@@ -48,6 +68,9 @@ msgstr "背景颜色"
 msgid "Black"
 msgstr "黑色"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "蓝色 - Shift"
 
@@ -59,6 +82,10 @@ msgstr "取消执行？"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "清空"
@@ -75,8 +102,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "默认"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "删除搜索历史？"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "是否立即安装？"
@@ -92,11 +128,30 @@ msgstr "下载全部 %d 种缺少的语言？"
 msgid "Downloading language %d of %d ..."
 msgstr "正在下载语言 %d / %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "启用/禁用检查在线更新"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -112,6 +167,9 @@ msgstr "执行进度："
 msgid "Exit"
 msgstr "退出"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - 关闭且不采用文本"
 
@@ -121,8 +179,14 @@ msgstr "下载语言失败，请稍后重试"
 msgid "Fast forward - Insert space"
 msgstr "快进 - 插入空格"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "字体大小（-10 至 +30）"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "绿色 - Enter：确认文本并关闭"
@@ -135,6 +199,9 @@ msgstr "隐藏"
 
 msgid "Image virtual keyboard"
 msgstr "镜像自带虚拟键盘"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - 再次显示此屏幕"
@@ -164,6 +231,9 @@ msgstr "在键盘边缘按左/右 - 切换到建议或搜索历史"
 msgid "Loading the keyboard layout %s failed"
 msgstr "加载键盘布局 %s 失败"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - 设置、安装语言、清除搜索历史"
 
@@ -178,6 +248,9 @@ msgstr "新虚拟键盘 - 原始代码 SamSamSam (e2iplayer)。贡献者：mfara
 
 msgid "New Virtual Keyboard Settings"
 msgstr "新虚拟键盘设置"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "新版本"
@@ -198,11 +271,17 @@ msgstr "数字键盘"
 msgid "Numeric keypad for numbers"
 msgstr "数字输入使用数字键盘"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - 输入所选按键 / 采用所选建议或历史条目"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / 绿色 - 确认，EXIT - 取消"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - 在键盘、建议和搜索历史之间切换"
@@ -212,6 +291,9 @@ msgstr "下页 - 清除输入文本"
 
 msgid "Page Up - Insert space"
 msgstr "上页 - 插入空格"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "按 OK 安装语言"
@@ -225,6 +307,9 @@ msgstr "上一个 / 下一个 - 在键盘、建议和搜索历史之间切换"
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "红色 - 退格 / 在搜索历史中：删除该条目"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "记住上次搜索内容"
 
@@ -235,11 +320,23 @@ msgstr "全部移除"
 msgid "Remove all %d installed languages?"
 msgstr "移除全部 %d 种已安装的语言？"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "重启界面"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "重新启动enigma2以加载新设置？"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "快退 - 清除输入文本"
@@ -253,8 +350,18 @@ msgstr "保存"
 msgid "Search history"
 msgstr "搜索历史"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "搜索历史条目数（1-99999）"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "半透明"
@@ -277,6 +384,15 @@ msgstr "显示搜索历史"
 msgid "Show suggestions"
 msgstr "显示建议"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "建议"
 
@@ -298,8 +414,17 @@ msgstr "文本输入法-键盘"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "缺少镜像自带键盘的备份，新虚拟键盘将保持启用。"
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "透明"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "虚拟键盘"
@@ -307,5 +432,29 @@ msgstr "虚拟键盘"
 msgid "Yellow - AltGr"
 msgstr "黄色 - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "已可用"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

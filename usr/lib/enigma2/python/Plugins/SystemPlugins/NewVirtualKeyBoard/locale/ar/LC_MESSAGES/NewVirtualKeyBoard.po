@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-09-30 00:37+0200\n"
 "Last-Translator: RAED\n"
 "Language-Team: \n"
@@ -23,6 +23,14 @@ msgstr ""
 "اضغط OK أو Exit للإلغاء!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "تم تنزيل %d لغة"
 
@@ -30,8 +38,20 @@ msgstr "تم تنزيل %d لغة"
 msgid "%d languages downloaded, %d failed"
 msgstr "تم تنزيل %d لغة، وفشل %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - إدخال النص كما في الهاتف، عند تحديد حقل الإدخال"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "جميع اللغات مثبتة"
@@ -48,6 +68,9 @@ msgstr "لون الخلفية"
 msgid "Black"
 msgstr "أسود"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "أزرق - Shift"
 
@@ -59,6 +82,10 @@ msgstr "إلغاء التنفيذ؟"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "مسح"
@@ -75,8 +102,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "افتراضي"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "حذف سجل البحث؟"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "هل تريد التثبيت الآن؟"
@@ -92,11 +128,30 @@ msgstr "تنزيل جميع اللغات الناقصة (%d)؟"
 msgid "Downloading language %d of %d ..."
 msgstr "جاري تنزيل اللغة %d من %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "تفعيل/تعطيل التحقق من التحديثات عبر الإنترنت"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -112,6 +167,9 @@ msgstr "تقدم التنفيذ:"
 msgid "Exit"
 msgstr "خروج"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - إغلاق دون اعتماد النص"
 
@@ -121,8 +179,14 @@ msgstr "فشل تنزيل اللغة، حاول لاحقًا"
 msgid "Fast forward - Insert space"
 msgstr "تقديم سريع - إدراج مسافة"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "حجم الخط (-10 إلى +30)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "أخضر - Enter: تأكيد النص والإغلاق"
@@ -135,6 +199,9 @@ msgstr "إخفاء"
 
 msgid "Image virtual keyboard"
 msgstr "لوحة المفاتيح الافتراضية للنظام"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "معلومات - عرض هذه الشاشة مرة أخرى"
@@ -164,6 +231,9 @@ msgstr "يسار / يمين عند حافة لوحة المفاتيح - الان
 msgid "Loading the keyboard layout %s failed"
 msgstr "فشل تحميل تخطيط لوحة المفاتيح %s"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - الإعدادات، تثبيت اللغات، مسح سجل البحث"
 
@@ -178,6 +248,9 @@ msgstr "لوحة مفاتيح افتراضية جديدة - الكود الأص�
 
 msgid "New Virtual Keyboard Settings"
 msgstr "إعدادات لوحة المفاتيح الافتراضية الجديدة"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "إصدار جديد"
@@ -198,11 +271,17 @@ msgstr "لوحة الأرقام"
 msgid "Numeric keypad for numbers"
 msgstr "لوحة الأرقام للحقول الرقمية"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - كتابة المفتاح المحدد / اعتماد الاقتراح أو إدخال السجل المحدد"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / الأخضر - قبول، EXIT - إلغاء"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - التبديل بين لوحة المفاتيح والاقتراحات وسجل البحث"
@@ -212,6 +291,9 @@ msgstr "صفحة لأسفل - مسح نص الإدخال"
 
 msgid "Page Up - Insert space"
 msgstr "صفحة لأعلى - إضافة مسافة"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "اضغط موافق لتثبيت اللغة"
@@ -225,6 +307,9 @@ msgstr "السابق / التالي - التبديل بين لوحة المفا�
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "أحمر - حذف للخلف / في سجل البحث: حذف الإدخال"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "تذكر آخر عملية بحث"
 
@@ -235,11 +320,23 @@ msgstr "إزالة الكل"
 msgid "Remove all %d installed languages?"
 msgstr "إزالة جميع اللغات المثبتة (%d)؟"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "إعادة تشغيل الواجهة"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "إعادة تشغيل enigma2 لتحميل إعدادات جديدة؟"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "ترجيع - مسح نص الإدخال"
@@ -253,8 +350,18 @@ msgstr "حفظ"
 msgid "Search history"
 msgstr "سجل البحث"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "عدد إدخالات سجل البحث (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "شبه شفاف"
@@ -277,6 +384,15 @@ msgstr "عرض سجل البحث"
 msgid "Show suggestions"
 msgstr "عرض الاقتراحات"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "الاقتراحات"
 
@@ -298,8 +414,17 @@ msgstr "طريقة إدخال النص - لوحة المفاتيح"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "النسخة الاحتياطية للوحة مفاتيح النظام مفقودة، ستبقى لوحة المفاتيح الافتراضية الجديدة مفعلة."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "شفاف"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "لوحة المفاتيح الافتراضية"
@@ -307,5 +432,29 @@ msgstr "لوحة المفاتيح الافتراضية"
 msgid "Yellow - AltGr"
 msgstr "أصفر - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "متوفر"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

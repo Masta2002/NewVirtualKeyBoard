@@ -131,8 +131,9 @@ release tag (`inherit gittag`).
   RED removes all installed languages, GREEN downloads all missing ones
 - 🔎 search **suggestions** from Google, YouTube, Bing, DuckDuckGo or IMDb, in
   the language of the layout
-- 🕘 **search history**, sorted while typing, with a size limit; RED deletes
-  single entries
+- 🕘 **search history**, sorted while typing (can be turned off), with a size limit; RED deletes
+  single entries; the settings' **search history editor** deletes, renames,
+  adds, sorts (A-Z/Z-A or by hand) and jumps to entries with 0-9
 - 🔢 **numeric keypad** for number and PIN fields
 - ✍️ dead keys (accents), AltGr, Shift, Caps Lock, multi-tap input with 0-9,
   USB keyboards
@@ -158,7 +159,7 @@ release tag (`inherit gittag`).
 | ⏩ CH+ / FAST FORWARD | insert space |
 | ⏪ CH- / REWIND | clear the text |
 | 🔢 0-9 | text input like on a phone (text field selected) |
-| ⚙️ MENU | settings, install layouts, clear the search history |
+| ⚙️ MENU | settings, install layouts, clear or edit the search history |
 | ℹ️ INFO | key help |
 | ❌ EXIT | close without taking the text |
 

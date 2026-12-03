@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,6 +23,14 @@ msgid ""
 msgstr ""
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr ""
 
@@ -30,7 +38,19 @@ msgstr ""
 msgid "%d languages downloaded, %d failed"
 msgstr ""
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
+msgstr ""
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
 msgstr ""
 
 msgid "All languages are installed"
@@ -48,6 +68,9 @@ msgstr ""
 msgid "Black"
 msgstr ""
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr ""
 
@@ -58,6 +81,10 @@ msgid "Cancel execution?"
 msgstr ""
 
 msgid "Caps"
+msgstr ""
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
 msgstr ""
 
 msgid "Clear"
@@ -75,7 +102,16 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
+msgstr ""
+
+msgid "Disable reordering"
 msgstr ""
 
 msgid "Do you want to install it now?"
@@ -92,10 +128,29 @@ msgstr ""
 msgid "Downloading language %d of %d ..."
 msgstr ""
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr ""
 
 msgid "Enter"
+msgstr ""
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
 msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
@@ -112,6 +167,9 @@ msgstr ""
 msgid "Exit"
 msgstr ""
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr ""
 
@@ -121,7 +179,13 @@ msgstr ""
 msgid "Fast forward - Insert space"
 msgstr ""
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
+msgstr ""
+
+msgid "Green - Enable / disable manual reordering"
 msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
@@ -134,6 +198,9 @@ msgid "Hide"
 msgstr ""
 
 msgid "Image virtual keyboard"
+msgstr ""
+
+msgid "Info - Show this help"
 msgstr ""
 
 msgid "Info - Show this screen again"
@@ -164,6 +231,9 @@ msgstr ""
 msgid "Loading the keyboard layout %s failed"
 msgstr ""
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr ""
 
@@ -177,6 +247,9 @@ msgid "New Virtual Keyboard - Original code SamSamSam (e2iplayer). Contributors:
 msgstr ""
 
 msgid "New Virtual Keyboard Settings"
+msgstr ""
+
+msgid "New entry"
 msgstr ""
 
 msgid "New version"
@@ -198,10 +271,16 @@ msgstr ""
 msgid "Numeric keypad for numbers"
 msgstr ""
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr ""
 
 msgid "OK / GREEN - accept, EXIT - cancel"
+msgstr ""
+
+msgid "Order stays fixed - useful for browsing by letter jump."
 msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
@@ -211,6 +290,9 @@ msgid "Page Down - Clear input text"
 msgstr ""
 
 msgid "Page Up - Insert space"
+msgstr ""
+
+msgid "Please select an entry."
 msgstr ""
 
 msgid "Press ok to install language"
@@ -225,6 +307,9 @@ msgstr ""
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr ""
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr ""
 
@@ -235,10 +320,22 @@ msgstr ""
 msgid "Remove all %d installed languages?"
 msgstr ""
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr ""
 
 msgid "Restart enigma2 to load new settings?"
+msgstr ""
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
 msgstr ""
 
 msgid "Rewind - Clear input text"
@@ -253,7 +350,17 @@ msgstr ""
 msgid "Search history"
 msgstr ""
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
+msgstr ""
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
 msgstr ""
 
 msgid "Semi-transparent"
@@ -277,6 +384,15 @@ msgstr ""
 msgid "Show suggestions"
 msgstr ""
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr ""
 
@@ -298,7 +414,16 @@ msgstr ""
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr ""
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
+msgstr ""
+
+msgid "Unfix order"
 msgstr ""
 
 msgid "Virtual Keyboard"
@@ -307,5 +432,29 @@ msgstr ""
 msgid "Yellow - AltGr"
 msgstr ""
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
+msgstr ""
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
 msgstr ""

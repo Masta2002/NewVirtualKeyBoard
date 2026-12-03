@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-10-09 18:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,6 +21,14 @@ msgstr ""
 "Натиснете OK или Exit за отказ!"
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "Изтеглени езици: %d"
 
@@ -28,8 +36,20 @@ msgstr "Изтеглени езици: %d"
 msgid "%d languages downloaded, %d failed"
 msgstr "Изтеглени езици: %d, неуспешни: %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Въвеждане на текст като на телефон, когато е избрано полето за въвеждане"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Всички езици са инсталирани"
@@ -46,6 +66,9 @@ msgstr "Цвят на фона"
 msgid "Black"
 msgstr "Черен"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Син - Shift"
 
@@ -57,6 +80,10 @@ msgstr "Прекъсване на изпълнението?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Изчисти"
@@ -73,8 +100,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "По подразбиране"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "Да се изтрие ли историята на търсенето?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "Желаете ли да я инсталирате сега?"
@@ -90,11 +126,30 @@ msgstr "Да се изтеглят ли всички липсващи езици
 msgid "Downloading language %d of %d ..."
 msgstr "Изтегляне на език %d от %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Вкл./изкл. проверка за онлайн актуализации"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -110,6 +165,9 @@ msgstr "Напредък на изпълнението:"
 msgid "Exit"
 msgstr "Изход"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Затваряне без въвеждане на текста"
 
@@ -119,8 +177,14 @@ msgstr "Езикът не можа да бъде изтеглен, опитай�
 msgid "Fast forward - Insert space"
 msgstr "Превъртане напред - Вмъкване на интервал"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Размер на шрифта (-10 до +30)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Зелен - Enter: потвърждаване на текста и затваряне"
@@ -133,6 +197,9 @@ msgstr "Скрий"
 
 msgid "Image virtual keyboard"
 msgstr "Вградена виртуална клавиатура на имиджа"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - Повторно показване на този екран"
@@ -162,6 +229,9 @@ msgstr "Ляво / Дясно в края на клавиатурата - Пре
 msgid "Loading the keyboard layout %s failed"
 msgstr "Клавиатурната подредба %s не можа да бъде заредена"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - Настройки, инсталиране на езици, изчистване на историята на търсенето"
 
@@ -176,6 +246,9 @@ msgstr "Нова виртуална клавиатура - Оригинален 
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Настройки на Нова виртуална клавиатура"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Нова версия"
@@ -196,11 +269,17 @@ msgstr "Цифрова клавиатура"
 msgid "Numeric keypad for numbers"
 msgstr "Цифрова клавиатура за числа"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Въвеждане на избрания клавиш / избраното предложение или запис от историята"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / ЗЕЛЕН - приемане, EXIT - отказ"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Превключване между клавиатура, предложения и история на търсенето"
@@ -210,6 +289,9 @@ msgstr "Page Down - Изчистване на въведения текст"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Вмъкване на интервал"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Натиснете OK, за да инсталирате езика"
@@ -223,6 +305,9 @@ msgstr "Предишен / Следващ - Превключване между 
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Червен - Backspace / в историята на търсенето: изтриване на записа"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Запомняне на последното търсене"
 
@@ -233,11 +318,23 @@ msgstr "Премахни всички"
 msgid "Remove all %d installed languages?"
 msgstr "Да се премахнат ли всички инсталирани езици (%d)?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "Рестарт на GUI"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "Рестартиране на enigma2 за зареждане на новите настройки?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Превъртане назад - Изчистване на въведения текст"
@@ -251,8 +348,18 @@ msgstr "Запази"
 msgid "Search history"
 msgstr "История на търсенето"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Записи в историята на търсенето (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Полупрозрачен"
@@ -275,6 +382,15 @@ msgstr "Показване на историята на търсенето"
 msgid "Show suggestions"
 msgstr "Показване на предложения"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Предложения"
 
@@ -296,8 +412,17 @@ msgstr "Метод за въвеждане на текст - клавиатур�
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "Резервното копие на клавиатурата на имиджа липсва, Нова виртуална клавиатура остава активна."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Прозрачен"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Виртуална клавиатура"
@@ -305,5 +430,29 @@ msgstr "Виртуална клавиатура"
 msgid "Yellow - AltGr"
 msgstr "Жълт - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "е налична"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""

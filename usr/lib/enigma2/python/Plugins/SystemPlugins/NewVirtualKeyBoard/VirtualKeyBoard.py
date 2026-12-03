@@ -27,6 +27,7 @@ from Components.Label import Label
 from Components.Input import Input
 from Components.Pixmap import Pixmap
 from Tools.LoadPixmap import LoadPixmap
+from Tools.NumericalTextInput import NumericalTextInput
 
 from Plugins.SystemPlugins.NewVirtualKeyBoard import _
 from Plugins.SystemPlugins.NewVirtualKeyBoard.layouts import (KbLayouts, defaultKBLAYOUT, KEY_TEXT, KEY_ESC, KEY_BACKSPACE, KEY_CLEAR,
@@ -37,7 +38,7 @@ from Plugins.SystemPlugins.NewVirtualKeyBoard.layouts import (KbLayouts, default
 from Plugins.SystemPlugins.NewVirtualKeyBoard.skin import KEY_IDS, MARKERS, KEY_ICONS, keyArt, keyMarker, keyboardSkin
 from Plugins.SystemPlugins.NewVirtualKeyBoard.suggestions import HISTORY_FILE, SearchHistory, SuggestionsFetcher
 from Plugins.SystemPlugins.NewVirtualKeyBoard.tools import (PY3, BACKGROUND_COLORS, AsciiKeyboardMode, PixmapWidget, byTier, desktopFactor,
-    eConnectCallback, fontOffset, getversioninfo, iconPath, isFHD, keyArtDir, menuIconsDir, offsetFont, pluginPath, scaleSkin, sc, setting,
+    eConnectCallback, findT9JumpIndex, fontOffset, getversioninfo, iconPath, isFHD, keyArtDir, menuIconsDir, offsetFont, pluginPath, scaleSkin, sc, setting,
     trace_error)
 
 VER = getversioninfo()
@@ -469,6 +470,7 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
         self.history = SearchHistory(hfile)
         self.searchHistoryList = []
         self.suggestions = []
+        self.numberInput = NumericalTextInput()    # T9 jump in the search history
         self.pendingSuggestions = None     # answer that came while the list had the focus
         self.beforeUpdateText = ''
         self.currentVKLayout = defaultKBLAYOUT
@@ -483,6 +485,12 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
         self.currentKeyId = KEY_TEXT
 
         self['actions'] = self.getActionMap()
+        # PREVIOUS / NEXT with a higher priority: openATV and VTi also bind
+        # these keys to deleteBackward / deleteForward in InputBoxActions
+        self['panelActions'] = ActionMap(['NVKActions'], {
+            'vk_prevpanel': self.togglesfocusBack,
+            'vk_nextpanel': self.togglesfocus,
+        }, -3)
         self['header'] = Label(' ')
         self['text'] = TextInput(text=text, maxSize=maxSize, visible_width=visible_width, type=type)
         self['flag'] = PixmapWidget()
@@ -542,8 +550,6 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
             'pageDown': self.clearText,
             'menu': self.showSettings,
             'vk_help': self.showHelp,
-            'vk_prevpanel': self.togglesfocusBack,
-            'vk_nextpanel': self.togglesfocus,
             'vk_space': self.insertSpace,
             'vk_cleartext': self.clearText,
             'vk_language': self.switchinstalledvklayout,
@@ -1073,12 +1079,24 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
         self.moveHorizontal(1)
 
     def keyNumberGlobal(self, number):
+        if self.focus == FOCUS_HISTORY:
+            self.jumpInHistory(number)
         # multi-tap input like on a phone, on the text field
-        if self.currentKeyId == KEY_TEXT:
+        elif self.currentKeyId == KEY_TEXT:
             try:
                 self['text'].number(number)
             except Exception:
                 trace_error()
+
+    def jumpInHistory(self, number):
+        # T9: the next history entry starting with the pressed key's letter
+        letter = self.numberInput.getKey(number)
+        if not letter:
+            return
+        entries = self.searchHistoryList
+        index = findT9JumpIndex(len(entries), self['historyList'].getCurrentIndex(), letter, lambda i: entries[i])
+        if index >= 0:
+            self['historyList'].moveToIndex(index)
 
     def keyGotAscii(self):
         # USB keyboard: typed characters always go to the text field, the
@@ -1156,6 +1174,12 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
         self.searchHistoryList = []
         self['historyList'].setList([])
 
+    def reloadSearchHistory(self):
+        # the search history editor (historyeditor.py) changed the file
+        # while this keyboard was open
+        self.searchHistoryList = self.history.sortedFor(self['text'].getText())
+        self['historyList'].setList([(x,) for x in self.searchHistoryList])
+
     # ---- settings and help ------------------------------------------------------------
 
     def showSettings(self):
@@ -1201,6 +1225,7 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
             (_("Page Down - Clear input text"), 'key_minus'),
             (_("Rewind - Clear input text"), 'key_rew'),
             (_("0-9 - Text input like on a phone, when the input field is selected"), 'key_0-9'),
+            (_("0-9 - In the search history: jump to the entries with that letter"), 'key_0-9'),
             (_("Menu - Settings, install languages, clear the search history"), 'key_menu'),
             (_("Info - Show this screen again"), 'key_info'),
             (_("Exit - Close without taking the text"), 'key_exit'),
@@ -1211,7 +1236,7 @@ class NewVirtualKeyBoard(Screen, SuggestionsFetcher, AsciiKeyboardMode):
 class HelpScreen(Screen):
     # remote control keys: icon + text per row, all rows without scrolling
 
-    ROW_H = 54      # FHD reference, scaled to the desktop
+    ROW_H = 51      # FHD reference, scaled to the desktop
     FONT = 26
     WIDTH = 1400
     TITLE_H = 60

@@ -282,6 +282,9 @@ class FakeList(object):
     def moveToIndex(self, i):
         self.index = i
 
+    def getCurrentIndex(self):
+        return getattr(self, 'index', 0)
+
     def moveSelection(self, step):
         pass
 
@@ -365,6 +368,8 @@ mod('Components.Label', Label=Label)
 mod('Components.Input', Input=type('Input', (object,), {'TEXT': 0, 'PIN': 1, 'NUMBER': 2, '__init__': lambda self, *a, **k: None}))
 mod('Components.Pixmap', Pixmap=Pixmap)
 mod('Tools.LoadPixmap', LoadPixmap=lambda p, *a, **k: ('pix', p))
+mod('Tools.NumericalTextInput', NumericalTextInput=type('NumericalTextInput', (object,), {'getKey': lambda self, number: {2: 'a', 6: 'm', 8: 't'}.get(number)}))
+mod('Screens.ChoiceBox', ChoiceBox=Anything)
 PLUGINS_ROOT = os.path.dirname(os.path.dirname(PLUGIN))
 mod('Tools.Directories', SCOPE_PLUGINS=1,
     resolveFilename=lambda scope, path='': os.path.join(PLUGINS_ROOT, path.replace('/', os.sep)))
@@ -640,7 +645,7 @@ check('skin is valid XML, screen width == desktop', root.get('size').split(',')[
 widgets = [w.get('name') for w in root.findall('widget') if w.get('name')]
 check('widget names unique', len(widgets) == len(set(widgets)), [n for n in widgets if widgets.count(n) > 1])
 screenWidgets = set(k for k in kb.keys())
-check('every screen widget is in the skin', screenWidgets <= set(widgets) | set(['actions']), sorted(screenWidgets - set(widgets)))
+check('every screen widget is in the skin', screenWidgets <= set(widgets) | set(['actions', 'panelActions']), sorted(screenWidgets - set(widgets)))
 check('every skin widget is created by the screen', set(widgets) <= screenWidgets, sorted(set(widgets) - screenWidgets))
 missingPix = [p.get('pixmap') for p in root.findall('ePixmap') if not os.path.exists(p.get('pixmap'))]
 check('every ePixmap file exists', not missingPix, missingPix)
@@ -770,7 +775,7 @@ cfg.updateonline.value = False
 st = setupmod.nvKeyboardSetup(Session(), True, None)
 check('keyOK of ConfigListScreen is not overridden', 'keyOK' not in setupmod.nvKeyboardSetup.__dict__ and st.keyOK() == 'image keyOK')
 st['config'] = FakeList()
-st['config'].current = st.list[2]
+st['config'].current = st.list[3]
 check('OK on a normal row is left to the image (returns 0)', st.keyActionRow() == 0)
 
 section('bug 2: layout id + suggestion locale')
@@ -1344,7 +1349,7 @@ kb = newKeyboard()
 kb.showHelp()
 helpArgs = kb.session.last()[0]
 rows = helpArgs[2]
-check('help has 17 rows', len(rows) == 17, len(rows))
+check('help has 18 rows', len(rows) == 18, len(rows))
 for tier in ('hd', 'fhd', 'wqhd'):
     missingIcons = [r[1] for r in rows if not os.path.exists(os.path.join(PLUGIN, 'skins', 'icons', 'menus', tier, r[1] + '.png'))]
     check('help icons exist (%s)' % tier, not missingIcons, missingIcons)
@@ -1353,11 +1358,11 @@ m = re.search(r'size="(\d+),(\d+)"', helpScreen.skin)
 check('help window fits the desktop', int(m.group(1)) <= WIDTH and int(m.group(2)) <= WIDTH * 9 // 16, m.group(0))
 check('help window: own title bar, no image border', 'source="Title"' in helpScreen.skin and 'flags="wfNoBorder"' in helpScreen.skin)
 menuH = int(re.search(r'<widget name="menu" position="[^"]+" size="\d+,(\d+)"', helpScreen.skin).group(1))
-check('help window: all 17 rows fit without scrolling', menuH >= len(rows) * int(round(54 * WIDTH / 1920.0)) - 2, (menuH, len(rows)))
+check('help window: all 18 rows fit without scrolling', menuH >= len(rows) * int(round(51 * WIDTH / 1920.0)) - 2, (menuH, len(rows)))
 helpScreen['menu'] = types.SimpleNamespace(l=Anything()) if PY3 else Anything()
 entries = helpScreen.buildRows()
 # enigma2 draws a MultiContent row from its 2nd element on (the 1st is data)
-check('help rows: data slot, text, icon', len(entries) == 17 and all(e[0] is None and e[1][0] == 'T' and e[2][0] == 'B' for e in entries), entries[0])
+check('help rows: data slot, text, icon', len(entries) == 18 and all(e[0] is None and e[1][0] == 'T' and e[2][0] == 'B' for e in entries), entries[0])
 check('help rows: the text is drawn', all(e[1][1]['text'] == r[0] for e, r in zip(entries, rows)))
 lst = vk.TextList()
 lst.l = type('L', (object,), {'getItemSize': lambda self: Size(300, 40)})()
@@ -1535,6 +1540,39 @@ if NET:
             check('live %s %s' % (provider, loc), isinstance(r, list) and len(r) > 0 and all(isinstance(x, str) for x in r), repr(r[:3]))
         except Exception as e:
             check('live %s %s' % (provider, loc), False, repr(e))
+
+section('search history editor')
+path = os.path.join(TMP, 'history3')
+h = suggestions.SearchHistory(path)
+h.replaceAll(['Tatort', 'Matrix', 'Alien'])
+tools.setReorderOnReuseEnabled(path, False)
+h.add('Alien')
+check('fixed order: a reused entry stays', h.entries() == ['Tatort', 'Matrix', 'Alien'], h.entries())
+h.add('Dune')
+check('fixed order: a new entry goes to the top', h.entries() == ['Dune', 'Tatort', 'Matrix', 'Alien'], h.entries())
+cfg.historysort.value = False
+check('sorting while typing off: saved order', h.sortedFor('al') == h.entries(), h.sortedFor('al'))
+cfg.historysort.value = True
+check('sorting while typing on: matches first', h.sortedFor('al')[0] == 'Alien')
+
+kb = newKeyboard()
+check('PREVIOUS / NEXT in their own map', sorted(kb['panelActions']) == ['vk_nextpanel', 'vk_prevpanel'])
+kb.searchHistoryList = ['Tatort', 'Matrix', 'Alien']
+kb['historyList'].index = 0
+kb.focus = vk.FOCUS_HISTORY
+kb.keyNumberGlobal(2)
+check('number key in the history jumps by letter', kb['historyList'].index == 2, kb['historyList'].index)
+
+import Plugins.SystemPlugins.NewVirtualKeyBoard.historyeditor as editormod  # noqa: E402
+tools.setReorderOnReuseEnabled(path, True)
+ed = editormod.SearchHistoryEditor(Session(), path)
+ed['list'] = FakeList()
+ed.onStart()
+ed.applySortMode(1)
+check('editor: A-Z sorts and fixes the order', ed.entries == ['Alien', 'Dune', 'Matrix', 'Tatort'] and not tools.getReorderOnReuseEnabled(path), ed.entries)
+check('editor: nothing written before SAVE', h.entries()[0] == 'Dune')
+ed.keySave()
+check('editor: SAVE writes the list', suggestions.SearchHistory(path).entries() == ed.entries)
 
 shutil.rmtree(TMP)
 print('=== %d failures' % len(FAILS), FAILS)

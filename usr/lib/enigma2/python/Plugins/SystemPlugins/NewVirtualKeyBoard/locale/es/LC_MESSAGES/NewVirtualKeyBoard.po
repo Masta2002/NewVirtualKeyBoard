@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-02 19:52+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
 "PO-Revision-Date: 2026-10-09 18:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,6 +21,14 @@ msgstr ""
 "Pulse OK o Exit para cancelar."
 
 #, python-format
+msgid "%d duplicate entries removed."
+msgstr ""
+
+#, python-format
+msgid "%d duplicate entry removed."
+msgstr ""
+
+#, python-format
 msgid "%d languages downloaded"
 msgstr "Idiomas descargados: %d"
 
@@ -28,8 +36,20 @@ msgstr "Idiomas descargados: %d"
 msgid "%d languages downloaded, %d failed"
 msgstr "Idiomas descargados: %d, fallidos: %d"
 
+msgid "0-9 - In the search history: jump to the entries with that letter"
+msgstr ""
+
+msgid "0-9 - Jump to entries starting with that letter"
+msgstr ""
+
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Escribir como en un teléfono, con el campo de entrada seleccionado"
+
+msgid "A-Z"
+msgstr ""
+
+msgid "Add new entry"
+msgstr ""
 
 msgid "All languages are installed"
 msgstr "Todos los idiomas están instalados"
@@ -46,6 +66,9 @@ msgstr "Color de fondo"
 msgid "Black"
 msgstr "Negro"
 
+msgid "Blue - Edit the selected entry (same as OK)"
+msgstr ""
+
 msgid "Blue - Shift"
 msgstr "Azul - Mayús"
 
@@ -57,6 +80,10 @@ msgstr "¿Cancelar la ejecución?"
 
 msgid "Caps"
 msgstr "Caps"
+
+#, python-format
+msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
+msgstr ""
 
 msgid "Clear"
 msgstr "Borrar"
@@ -73,8 +100,17 @@ msgstr "Ctrl"
 msgid "Default"
 msgstr "Predeterminado"
 
+msgid "Delete"
+msgstr ""
+
+msgid "Delete entry"
+msgstr ""
+
 msgid "Delete the search history?"
 msgstr "¿Borrar el historial de búsqueda?"
+
+msgid "Disable reordering"
+msgstr ""
 
 msgid "Do you want to install it now?"
 msgstr "¿Desea instalarlo ahora?"
@@ -90,11 +126,30 @@ msgstr "¿Descargar todos los idiomas que faltan (%d)?"
 msgid "Downloading language %d of %d ..."
 msgstr "Descargando idioma %d de %d ..."
 
+msgid "Edit entry"
+msgstr ""
+
+msgid "Edit search history"
+msgstr ""
+
+msgid "Empty entries are not allowed."
+msgstr ""
+
+msgid "Enable reordering"
+msgstr ""
+
 msgid "Enable/Disable Checking Online Update"
 msgstr "Activar/desactivar la búsqueda de actualizaciones en línea"
 
 msgid "Enter"
 msgstr "Enter"
+
+#, python-format
+msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
+msgstr ""
+
+msgid "Error while saving."
+msgstr ""
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -110,6 +165,9 @@ msgstr "Progreso de la ejecución:"
 msgid "Exit"
 msgstr "Salir"
 
+msgid "Exit - Close the editor - or stop manual reordering if it's active"
+msgstr ""
+
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Cerrar sin aceptar el texto"
 
@@ -119,8 +177,14 @@ msgstr "No se pudo descargar el idioma, inténtelo más tarde"
 msgid "Fast forward - Insert space"
 msgstr "Avance rápido - Insertar espacio"
 
+msgid "Fix order"
+msgstr ""
+
 msgid "Font size (-10 to +30)"
 msgstr "Tamaño de fuente (-10 a +30)"
+
+msgid "Green - Enable / disable manual reordering"
+msgstr ""
 
 msgid "Green - Enter: confirm the text and close"
 msgstr "Verde - Enter: confirmar el texto y cerrar"
@@ -133,6 +197,9 @@ msgstr "Ocultar"
 
 msgid "Image virtual keyboard"
 msgstr "Teclado virtual de la imagen"
+
+msgid "Info - Show this help"
+msgstr ""
 
 msgid "Info - Show this screen again"
 msgstr "Info - Mostrar de nuevo esta pantalla"
@@ -162,6 +229,9 @@ msgstr "Izquierda / Derecha en el borde del teclado - Cambiar a las sugerencias 
 msgid "Loading the keyboard layout %s failed"
 msgstr "No se pudo cargar la distribución del teclado %s"
 
+msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
+msgstr ""
+
 msgid "Menu - Settings, install languages, clear the search history"
 msgstr "Menu - Configuración, instalar idiomas, borrar el historial de búsqueda"
 
@@ -176,6 +246,9 @@ msgstr "Nuevo Teclado Virtual - Código original SamSamSam (e2iplayer). Colabora
 
 msgid "New Virtual Keyboard Settings"
 msgstr "Configuración de Nuevo Teclado Virtual"
+
+msgid "New entry"
+msgstr ""
 
 msgid "New version"
 msgstr "Nueva versión"
@@ -196,11 +269,17 @@ msgstr "Teclado numérico"
 msgid "Numeric keypad for numbers"
 msgstr "Teclado numérico para campos numéricos"
 
+msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
+msgstr ""
+
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Escribir la tecla seleccionada / usar la sugerencia o entrada del historial seleccionada"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / VERDE - aceptar, EXIT - cancelar"
+
+msgid "Order stays fixed - useful for browsing by letter jump."
+msgstr ""
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
 msgstr "PVR - Cambiar entre teclado, sugerencias e historial de búsqueda"
@@ -210,6 +289,9 @@ msgstr "Page Down - Borrar el texto introducido"
 
 msgid "Page Up - Insert space"
 msgstr "Page Up - Insertar espacio"
+
+msgid "Please select an entry."
+msgstr ""
 
 msgid "Press ok to install language"
 msgstr "Pulse OK para instalar el idioma"
@@ -223,6 +305,9 @@ msgstr "Anterior / Siguiente - Cambiar entre teclado, sugerencias e historial de
 msgid "Red - Backspace / in the search history: delete the entry"
 msgstr "Rojo - Retroceso / en el historial de búsqueda: eliminar la entrada"
 
+msgid "Red - Delete the selected entry"
+msgstr ""
+
 msgid "Remember last search entry"
 msgstr "Recordar la última búsqueda"
 
@@ -233,11 +318,23 @@ msgstr "Eliminar todos"
 msgid "Remove all %d installed languages?"
 msgstr "¿Eliminar todos los idiomas instalados (%d)?"
 
+msgid "Rename"
+msgstr ""
+
+msgid "Reset to saved order"
+msgstr ""
+
 msgid "Restart GUI"
 msgstr "Reiniciar GUI"
 
 msgid "Restart enigma2 to load new settings?"
 msgstr "¿Reiniciar enigma2 para cargar la nueva configuración?"
+
+msgid "Reused entries move back to the top again."
+msgstr ""
+
+msgid "Revert to the saved order? Unsaved changes will be lost."
+msgstr ""
 
 msgid "Rewind - Clear input text"
 msgstr "Retroceso rápido - Borrar el texto introducido"
@@ -251,8 +348,18 @@ msgstr "Guardar"
 msgid "Search history"
 msgstr "Historial de búsqueda"
 
+msgid "Search history - options"
+msgstr ""
+
 msgid "Search history entries (1-99999)"
 msgstr "Entradas del historial de búsqueda (1-99999)"
+
+msgid "Search history saved."
+msgstr ""
+
+#, python-format
+msgid "Search history saved. %d duplicate entries removed."
+msgstr ""
 
 msgid "Semi-transparent"
 msgstr "Semitransparente"
@@ -275,6 +382,15 @@ msgstr "Mostrar historial de búsqueda"
 msgid "Show suggestions"
 msgstr "Mostrar sugerencias"
 
+msgid "Sort A-Z"
+msgstr ""
+
+msgid "Sort Z-A"
+msgstr ""
+
+msgid "Sort search history while typing"
+msgstr ""
+
 msgid "Suggestions"
 msgstr "Sugerencias"
 
@@ -296,8 +412,17 @@ msgstr "Método de entrada de texto - teclado"
 msgid "The backup of the image keyboard is missing, the New Virtual Keyboard stays active."
 msgstr "Falta la copia de seguridad del teclado de la imagen, el Nuevo Teclado Virtual sigue activo."
 
+msgid "The order is now fixed - MENU lets you unfix it again."
+msgstr ""
+
+msgid "There are unsaved changes. Save now?"
+msgstr ""
+
 msgid "Transparent"
 msgstr "Transparente"
+
+msgid "Unfix order"
+msgstr ""
 
 msgid "Virtual Keyboard"
 msgstr "Teclado virtual"
@@ -305,5 +430,29 @@ msgstr "Teclado virtual"
 msgid "Yellow - AltGr"
 msgstr "Amarillo - AltGr"
 
+msgid "Yellow - Save all changes to disk"
+msgstr ""
+
+msgid "Z-A"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "fixed"
+msgstr ""
+
 msgid "is available"
 msgstr "está disponible"
+
+msgid "manual"
+msgstr ""
+
+msgid "saved"
+msgstr ""
+
+msgid "to top"
+msgstr ""
+
+msgid "unsorted"
+msgstr ""
