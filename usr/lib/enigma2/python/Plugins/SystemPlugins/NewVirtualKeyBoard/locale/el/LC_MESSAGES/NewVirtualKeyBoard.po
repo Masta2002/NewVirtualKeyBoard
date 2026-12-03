@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 14:06+0000\n"
-"PO-Revision-Date: 2026-10-02 22:01+0300\n"
+"PO-Revision-Date: 2026-12-03 20:20+0200\n"
 "Last-Translator: \n"
 "Language-Team: giorbak\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 msgid ""
@@ -27,11 +27,11 @@ msgstr ""
 
 #, python-format
 msgid "%d duplicate entries removed."
-msgstr ""
+msgstr "Αφαιρέθηκαν %d διπλότυπες εγγραφές."
 
 #, python-format
 msgid "%d duplicate entry removed."
-msgstr ""
+msgstr "Αφαιρέθηκε %d διπλότυπη εγγραφή."
 
 #, python-format
 msgid "%d languages downloaded"
@@ -42,19 +42,19 @@ msgid "%d languages downloaded, %d failed"
 msgstr "Έγινε λήψη %d γλωσσών, %d απέτυχαν"
 
 msgid "0-9 - In the search history: jump to the entries with that letter"
-msgstr ""
+msgstr "0-9 - Στο ιστορικό αναζητήσεων: Μετάβαση στις εγγραφές που αρχίζουν με αυτό το γράμμα"
 
 msgid "0-9 - Jump to entries starting with that letter"
-msgstr ""
+msgstr "0-9 - Μετάβαση στις εγγραφές που αρχίζουν με αυτό το γράμμα"
 
 msgid "0-9 - Text input like on a phone, when the input field is selected"
 msgstr "0-9 - Εισαγωγή κειμένου όπως σε τηλέφωνο, όταν είναι επιλεγμένο το πεδίο εισαγωγής"
 
 msgid "A-Z"
-msgstr ""
+msgstr "A-Z"
 
 msgid "Add new entry"
-msgstr ""
+msgstr "Προσθήκη νέας εγγραφής"
 
 msgid "All languages are installed"
 msgstr "Όλες οι γλώσσες είναι εγκατεστημένες"
@@ -72,10 +72,10 @@ msgid "Black"
 msgstr "Μαύρο"
 
 msgid "Blue - Edit the selected entry (same as OK)"
-msgstr ""
+msgstr "Μπλε - Επεξεργασία της επιλεγμένης εγγραφής (όπως το OK)"
 
 msgid "Blue - Shift"
-msgstr "Μπλε - Shift"
+msgstr "Blue - Πλήκτρο Shift (Πεζά-κεφαλαία)"
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -88,13 +88,13 @@ msgstr "Caps"
 
 #, python-format
 msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
-msgstr ""
+msgstr "Μετακίνηση: %s | ΠΑΝΩ/ΚΑΤΩ=Μετακίνηση, OK=Τοποθέτηση"
 
 msgid "Clear"
 msgstr "Clear"
 
 msgid "Clear search history"
-msgstr "Εκκαθάριση ιστορικού αναζήτησης"
+msgstr "Εκκαθάριση ιστορικού αναζητήσεων"
 
 msgid "Console"
 msgstr "Κονσόλα"
@@ -106,16 +106,16 @@ msgid "Default"
 msgstr "Προεπιλογή"
 
 msgid "Delete"
-msgstr ""
+msgstr "Διαγραφή"
 
 msgid "Delete entry"
-msgstr ""
+msgstr "Διαγραφή εγγραφής"
 
 msgid "Delete the search history?"
-msgstr "Να γίνει διαγραφή του ιστορικού αναζήτησης;"
+msgstr "Να γίνει διαγραφή του ιστορικού αναζητήσεων;"
 
 msgid "Disable reordering"
-msgstr ""
+msgstr "Απενεργοποίηση αναδιάταξης"
 
 msgid "Do you want to install it now?"
 msgstr "Θέλετε να την εγκαταστήσετε τώρα;"
@@ -132,16 +132,16 @@ msgid "Downloading language %d of %d ..."
 msgstr "Γίνεται λήψη της γλώσσας %d από %d ..."
 
 msgid "Edit entry"
-msgstr ""
+msgstr "Επεξεργασία εγγραφής"
 
 msgid "Edit search history"
-msgstr ""
+msgstr "Επεξεργασία ιστορικού αναζητήσεων"
 
 msgid "Empty entries are not allowed."
-msgstr ""
+msgstr "Δεν επιτρέπονται κενές εγγραφές."
 
 msgid "Enable reordering"
-msgstr ""
+msgstr "Ενεργοποίηση αναδιάταξης"
 
 msgid "Enable/Disable Checking Online Update"
 msgstr "Ενεργοποίηση/απενεργοποίηση ελέγχου online ενημέρωσης"
@@ -151,10 +151,10 @@ msgstr "Enter"
 
 #, python-format
 msgid "Entries: %d | Sort: %s | Status: %s | Reuse jumps: %s"
-msgstr ""
+msgstr "Εγγραφές: %d | Ταξινόμηση: %s | Κατάσταση: %s | Νέα χρήση μετακινεί: %s"
 
 msgid "Error while saving."
-msgstr ""
+msgstr "Σφάλμα κατά την αποθήκευση."
 
 #. TRANSLATORS: key caps of the on-screen keyboard - keep them as
 #. short as the English ones, the keys are small
@@ -168,10 +168,10 @@ msgid "Execution progress:"
 msgstr "Πρόοδος εκτέλεσης:"
 
 msgid "Exit"
-msgstr "Έξοδος"
+msgstr "Exit"
 
 msgid "Exit - Close the editor - or stop manual reordering if it's active"
-msgstr ""
+msgstr "Exit - Κλείσιμο του επεξεργαστή - ή διακοπή της χειροκίνητης αναδιάταξης, εάν είναι ενεργή"
 
 msgid "Exit - Close without taking the text"
 msgstr "Exit - Κλείσιμο χωρίς λήψη του κειμένου"
@@ -180,22 +180,22 @@ msgid "Failed to download language, try later"
 msgstr "Αποτυχία λήψης της γλώσσας, δοκιμάστε αργότερα"
 
 msgid "Fast forward - Insert space"
-msgstr "Γρήγορη προώθηση - Εισαγωγή κενού διαστήματος"
+msgstr "Fast forward - Εισαγωγή κενού διαστήματος"
 
 msgid "Fix order"
-msgstr ""
+msgstr "Κλείδωμα διάταξης"
 
 msgid "Font size (-10 to +30)"
 msgstr "Μέγεθος γραμματοσειράς (-10 έως +30)"
 
 msgid "Green - Enable / disable manual reordering"
-msgstr ""
+msgstr "Πράσινο - Ενεργοποίηση / απενεργοποίηση χειροκίνητης αναδιάταξης"
 
 msgid "Green - Enter: confirm the text and close"
-msgstr "Πράσινο - Enter: επιβεβαίωση του κειμένου και κλείσιμο"
+msgstr "Green - Πλήκτρο Enter: Επιβεβαίωση του κειμένου και κλείσιμο"
 
 msgid "Help"
-msgstr "Βοήθεια"
+msgstr "Help"
 
 msgid "Hide"
 msgstr "Απόκρυψη"
@@ -204,7 +204,7 @@ msgid "Image virtual keyboard"
 msgstr "Εικονικό πληκτρολόγιο του image"
 
 msgid "Info - Show this help"
-msgstr ""
+msgstr "Info - Εμφάνιση αυτής της βοήθειας"
 
 msgid "Info - Show this screen again"
 msgstr "Info - Εμφάνιση αυτής της οθόνης ξανά"
@@ -228,17 +228,17 @@ msgid "Left"
 msgstr "Αριστερά"
 
 msgid "Left / Right at the edge of the keyboard - Switch to the suggestions or the search history"
-msgstr "Αριστερά / Δεξιά στην άκρη του πληκτρολογίου - Εναλλαγή στις προτάσεις ή στο ιστορικό αναζήτησης"
+msgstr "Left / Right στην άκρη του πληκτρολογίου - Εναλλαγή στις προτάσεις ή στο ιστορικό αναζήτησης"
 
 #, python-format
 msgid "Loading the keyboard layout %s failed"
 msgstr "Αποτυχία φόρτωσης της διάταξης πληκτρολογίου %s"
 
 msgid "Menu - Add new entry, sort A-Z/Z-A, reset, reordering, fix/unfix order"
-msgstr ""
+msgstr "Menu - Προσθήκη νέας εγγραφής, ταξινόμηση A-Z/Z-A, επαναφορά, αναδιάταξη, κλείδωμα/ξεκλείδωμα διάταξης"
 
 msgid "Menu - Settings, install languages, clear the search history"
-msgstr "Menu - Ρυθμίσεις, εγκατάσταση γλωσσών, εκκαθάριση ιστορικού αναζήτησης"
+msgstr "Menu - Ρυθμίσεις, εγκατάσταση γλωσσών, εκκαθάριση ιστορικού αναζητήσεων"
 
 msgid "Mostly transparent"
 msgstr "Σχεδόν διαφανές"
@@ -253,7 +253,7 @@ msgid "New Virtual Keyboard Settings"
 msgstr "Ρυθμίσεις New Virtual KeyBoard"
 
 msgid "New entry"
-msgstr ""
+msgstr "Νέα εγγραφή"
 
 msgid "New version"
 msgstr "Νέα έκδοση"
@@ -275,28 +275,28 @@ msgid "Numeric keypad for numbers"
 msgstr "Αριθμητικό πληκτρολόγιο για αριθμούς"
 
 msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
-msgstr ""
+msgstr "OK - Επεξεργασία της επιλεγμένης εγγραφής (όπως το ΜΠΛΕ) - ή τοποθέτησή της κατά τη χειροκίνητη αναδιάταξη"
 
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
-msgstr "OK - Πληκτρολόγηση του επιλεγμένου πλήκτρου / επιλογή της επιλεγμένης πρότασης ή καταχώρισης ιστορικού"
+msgstr "OK - Πληκτρολόγηση του επιλεγμένου πλήκτρου / επιλογή της επιλεγμένης πρότασης ή εγγραφής ιστορικού"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
 msgstr "OK / ΠΡΑΣΙΝΟ - Αποδοχή, EXIT - Ακύρωση"
 
 msgid "Order stays fixed - useful for browsing by letter jump."
-msgstr ""
+msgstr "Η διάταξη παραμένει κλειδωμένη - Xρήσιμο για περιήγηση μέσω μετάβασης σε γράμμα."
 
 msgid "PVR - Switch between keyboard, suggestions and search history"
-msgstr "PVR - Εναλλαγή μεταξύ πληκτρολογίου, προτάσεων και ιστορικού αναζήτησης"
+msgstr "PVR - Εναλλαγή μεταξύ πληκτρολογίου, προτάσεων και ιστορικού αναζητήσεων"
 
 msgid "Page Down - Clear input text"
-msgstr "Σελίδα κάτω - Εκκαθάριση κειμένου εισαγωγής"
+msgstr "Page Down - Εκκαθάριση κειμένου εισαγωγής"
 
 msgid "Page Up - Insert space"
-msgstr "Σελίδα πάνω - Εισαγωγή διαστήματος"
+msgstr "Page Up - Εισαγωγή διαστήματος"
 
 msgid "Please select an entry."
-msgstr ""
+msgstr "Παρακαλώ επιλέξτε μια εγγραφή."
 
 msgid "Press ok to install language"
 msgstr "Πατήστε OK για να εγκαταστήσετε τη γλώσσα"
@@ -305,16 +305,16 @@ msgid "Press ok to remove language"
 msgstr "Πατήστε OK για να αφαιρέσετε τη γλώσσα"
 
 msgid "Previous / Next - Switch between keyboard, suggestions and search history"
-msgstr "Προηγούμενο / Επόμενο - Εναλλαγή μεταξύ πληκτρολογίου, προτάσεων και ιστορικού αναζήτησης"
+msgstr "Previous / Next - Εναλλαγή μεταξύ πληκτρολογίου, προτάσεων και ιστορικού αναζητήσεων"
 
 msgid "Red - Backspace / in the search history: delete the entry"
-msgstr "Κόκκινο - Backspace / στο ιστορικό αναζητήσεων: διαγραφή της καταχώρισης"
+msgstr "Κόκκινο - Backspace / στο ιστορικό αναζητήσεων: Διαγραφή της εγγραφής"
 
 msgid "Red - Delete the selected entry"
-msgstr ""
+msgstr "Κόκκινο - Διαγραφή της επιλεγμένης εγγραφής"
 
 msgid "Remember last search entry"
-msgstr "Απομνημόνευση τελευταίας καταχώρισης αναζήτησης"
+msgstr "Απομνημόνευση τελευταίας εγγραφής αναζήτησης"
 
 msgid "Remove all"
 msgstr "Αφαίρεση όλων"
@@ -324,10 +324,10 @@ msgid "Remove all %d installed languages?"
 msgstr "Να αφαιρεθούν και οι %d εγκατεστημένες γλώσσες;"
 
 msgid "Rename"
-msgstr ""
+msgstr "Μετονομασία"
 
 msgid "Reset to saved order"
-msgstr ""
+msgstr "Επαναφορά στην αποθηκευμένη διάταξη"
 
 msgid "Restart GUI"
 msgstr "Επανεκκίνηση του GUI"
@@ -336,13 +336,13 @@ msgid "Restart enigma2 to load new settings?"
 msgstr "Να γίνει επανεκκίνηση του enigma2 για να φορτωθούν οι νέες ρυθμίσεις;"
 
 msgid "Reused entries move back to the top again."
-msgstr ""
+msgstr "Οι εγγραφές που επαναχρησιμοποιούνται μετακινούνται ξανά στην κορυφή."
 
 msgid "Revert to the saved order? Unsaved changes will be lost."
-msgstr ""
+msgstr "Να γίνει επαναφορά στην αποθηκευμένη διάταξη; Οι μη αποθηκευμένες αλλαγές θα χαθούν."
 
 msgid "Rewind - Clear input text"
-msgstr "Επαναφορά - Εκκαθάριση κειμένου εισαγωγής"
+msgstr "Rewind - Εκκαθάριση κειμένου εισαγωγής"
 
 msgid "Right"
 msgstr "Δεξιά"
@@ -354,17 +354,17 @@ msgid "Search history"
 msgstr "Ιστορικό αναζητήσεων"
 
 msgid "Search history - options"
-msgstr ""
+msgstr "Ιστορικό αναζητήσεων - Επιλογές"
 
 msgid "Search history entries (1-99999)"
-msgstr "Καταχωρίσεις ιστορικού αναζήτησης (1-99999)"
+msgstr "Εγγραφές ιστορικού αναζητήσεων (1-99999)"
 
 msgid "Search history saved."
-msgstr ""
+msgstr "Το ιστορικό αναζητήσεων αποθηκεύτηκε."
 
 #, python-format
 msgid "Search history saved. %d duplicate entries removed."
-msgstr ""
+msgstr "Το ιστορικό αναζητήσεων αποθηκεύτηκε. Αφαιρέθηκαν %d διπλότυπες εγγραφές."
 
 msgid "Semi-transparent"
 msgstr "Ημιδιαφανές"
@@ -379,22 +379,22 @@ msgid "Show flags"
 msgstr "Εμφάνιση σημαιών"
 
 msgid "Show plugin in Plugin Browser"
-msgstr "Εμφάνιση NewVirtualKeyBoard στη Περιήγηση πρόσθετων"
+msgstr "Εμφάνιση NewVirtualKeyBoard στον Περιηγητή πρόσθετων"
 
 msgid "Show search history"
-msgstr "Εμφάνιση ιστορικού αναζήτησης"
+msgstr "Εμφάνιση ιστορικού αναζητήσεων"
 
 msgid "Show suggestions"
 msgstr "Εμφάνιση προτάσεων"
 
 msgid "Sort A-Z"
-msgstr ""
+msgstr "Ταξινόμηση A-Z"
 
 msgid "Sort Z-A"
-msgstr ""
+msgstr "Ταξινόμηση Z-A"
 
 msgid "Sort search history while typing"
-msgstr ""
+msgstr "Ταξινόμηση ιστορικού αναζητήσεων κατά την πληκτρολόγηση"
 
 msgid "Suggestions"
 msgstr "Προτάσεις"
@@ -406,7 +406,7 @@ msgid "Switching the keyboard failed"
 msgstr "Αποτυχία εναλλαγής του πληκτρολογίου"
 
 msgid "Text - Switch language"
-msgstr "Text - Εναλλαγή γλώσσας"
+msgstr "Text - Εναλλαγή γλωσσών"
 
 msgid "Text field alignment"
 msgstr "Στοίχιση πεδίου κειμένου"
@@ -418,46 +418,46 @@ msgid "The backup of the image keyboard is missing, the New Virtual Keyboard sta
 msgstr "Λείπει το αντίγραφο ασφαλείας του πληκτρολογίου του image, το New Virtual Keyboard παραμένει ενεργό."
 
 msgid "The order is now fixed - MENU lets you unfix it again."
-msgstr ""
+msgstr "Η διάταξη είναι πλέον κλειδωμένη - Από το MENU μπορείτε να την ξεκλειδώσετε ξανά."
 
 msgid "There are unsaved changes. Save now?"
-msgstr ""
+msgstr "Υπάρχουν μη αποθηκευμένες αλλαγές. Να γίνει αποθήκευση τώρα;"
 
 msgid "Transparent"
 msgstr "Διαφανές"
 
 msgid "Unfix order"
-msgstr ""
+msgstr "Ξεκλείδωμα διάταξης"
 
 msgid "Virtual Keyboard"
 msgstr "Εικονικό πληκτρολόγιο"
 
 msgid "Yellow - AltGr"
-msgstr "Κίτρινο - AltGr"
+msgstr "Yellow - Πλήκτρο AltGr"
 
 msgid "Yellow - Save all changes to disk"
-msgstr ""
+msgstr "Κίτρινο - Αποθήκευση όλων των αλλαγών στον δίσκο"
 
 msgid "Z-A"
-msgstr ""
+msgstr "Z-A"
 
 msgid "changed"
-msgstr ""
+msgstr "τροποποιημένη"
 
 msgid "fixed"
-msgstr ""
+msgstr "κλειδωμένη"
 
 msgid "is available"
 msgstr "είναι διαθέσιμη"
 
 msgid "manual"
-msgstr ""
+msgstr "χειροκίνητη"
 
 msgid "saved"
-msgstr ""
+msgstr "αποθηκευμένη"
 
 msgid "to top"
-msgstr ""
+msgstr "στην κορυφή"
 
 msgid "unsorted"
-msgstr ""
+msgstr "μη ταξινόμηση"

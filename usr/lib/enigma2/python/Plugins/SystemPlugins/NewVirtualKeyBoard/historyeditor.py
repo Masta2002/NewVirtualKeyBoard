@@ -50,25 +50,26 @@ class SearchHistoryEditor(Screen):
         suffix = byTier('', '_wqhd', '_sd')
         icons = [pluginPath('images', 'key_%s%s.png' % (colour, suffix)) for colour in ('red', 'green', 'yellow', 'blue')]
         if isFHD():
-            width, height = 1000, 860
+            width, height = 1000, 862
             titleH, titleFont = 56, 34
             listY, listH = 60, 650
-            statusY, statusH, statusFont = 714, 34, 22
-            buttonY, icon, labelOffset, labelW, labelH, labelFont = 756, 36, 44, 180, 36, 24
-            buttonX = (20, 270, 520, 770)
+            statusY, statusH, statusFont = 714, 60, 22
+            buttonY, icon, labelOffset, labelW, labelH, labelFont = 786, 38, 42, 200, 64, 24
+            buttonX = (12, 260, 508, 756)
         else:
-            width, height = 660, 568
+            width, height = 660, 570
             titleH, titleFont = 36, 22
             listY, listH = 40, 430
-            statusY, statusH, statusFont = 474, 22, 16
-            buttonY, icon, labelOffset, labelW, labelH, labelFont = 500, 24, 30, 120, 24, 16
-            buttonX = (14, 178, 342, 506)
+            statusY, statusH, statusFont = 474, 42, 16
+            buttonY, icon, labelOffset, labelW, labelH, labelFont = 522, 25, 28, 132, 44, 16
+            buttonX = (6, 170, 334, 498)
+        # status line and button labels are two lines high: long translations wrap
         out = ['<screen name="NVKSearchHistoryEditor" position="center,center" size="%d,%d" backgroundColor="#16000000" transparent="0" title="Search history" flags="wfNoBorder">' % (width, height)]
         out.append('<widget source="Title" render="Label" position="0,0" size="%d,%d" font="Regular;%d" halign="center" valign="center" foregroundColor="#ffffff" backgroundColor="#3f434f" transparent="0" />' % (width, titleH, titleFont))
         out.append('<widget name="list" position="0,%d" size="%d,%d" backgroundColor="#3f4450" transparent="0" scrollbarMode="showOnDemand" enableWrapAround="1" />' % (listY, width, listH))
-        out.append('<widget name="status" zPosition="2" position="0,%d" size="%d,%d" transparent="0" noWrap="1" font="Regular;%d" valign="center" halign="center" foregroundColor="#ffffff" backgroundColor="#0f64b2" />' % (statusY, width, statusH, statusFont))
+        out.append('<widget name="status" zPosition="2" position="0,%d" size="%d,%d" transparent="0" font="Regular;%d" valign="center" halign="center" foregroundColor="#ffffff" backgroundColor="#0f64b2" />' % (statusY, width, statusH, statusFont))
         for x, colour, pixmap in zip(buttonX, ('red', 'green', 'yellow', 'blue'), icons):
-            out.append('<widget name="key_%s_icon" position="%d,%d" size="%d,%d" pixmap="%s" zPosition="3" transparent="1" alphatest="blend" />' % (colour, x, buttonY, icon, icon, pixmap))
+            out.append('<widget name="key_%s_icon" position="%d,%d" size="%d,%d" pixmap="%s" zPosition="3" transparent="1" alphatest="blend" />' % (colour, x, buttonY + (labelH - icon) // 2, icon, icon, pixmap))
             out.append('<widget name="key_%s" position="%d,%d" size="%d,%d" zPosition="4" halign="left" valign="center" font="Regular;%d" transparent="1" foregroundColor="#ffffff" backgroundColor="#16000000" />' % (colour, x + labelOffset, buttonY, labelW, labelH, labelFont))
         out.append('</screen>')
         return scaleSkin('\n'.join(out))
