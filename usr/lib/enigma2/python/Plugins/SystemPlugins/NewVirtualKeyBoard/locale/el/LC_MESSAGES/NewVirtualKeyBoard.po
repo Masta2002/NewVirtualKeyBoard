@@ -3,12 +3,13 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
+#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: NewVirtualKeyBoard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 14:06+0000\n"
-"PO-Revision-Date: 2026-12-03 20:20+0200\n"
+"PO-Revision-Date: 2026-12-04 06:45+0200\n"
 "Last-Translator: \n"
 "Language-Team: giorbak\n"
 "Language: el\n"
@@ -72,10 +73,10 @@ msgid "Black"
 msgstr "Μαύρο"
 
 msgid "Blue - Edit the selected entry (same as OK)"
-msgstr "Μπλε - Επεξεργασία της επιλεγμένης εγγραφής (όπως το OK)"
+msgstr "Blue - Επεξεργασία της επιλεγμένης εγγραφής (όπως το OK)"
 
 msgid "Blue - Shift"
-msgstr "Blue - Πλήκτρο Shift (Πεζά-κεφαλαία)"
+msgstr "Blue - Shift"
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -88,7 +89,7 @@ msgstr "Caps"
 
 #, python-format
 msgid "Carrying: %s | UP/DOWN=Move, OK=Drop"
-msgstr "Μετακίνηση: %s | ΠΑΝΩ/ΚΑΤΩ=Μετακίνηση, OK=Τοποθέτηση"
+msgstr "Μετακίνηση: %s | UP/DOWN=Μετακίνηση, OK=Τοποθέτηση"
 
 msgid "Clear"
 msgstr "Clear"
@@ -189,10 +190,10 @@ msgid "Font size (-10 to +30)"
 msgstr "Μέγεθος γραμματοσειράς (-10 έως +30)"
 
 msgid "Green - Enable / disable manual reordering"
-msgstr "Πράσινο - Ενεργοποίηση / απενεργοποίηση χειροκίνητης αναδιάταξης"
+msgstr "Green - Ενεργοποίηση / απενεργοποίηση χειροκίνητης αναδιάταξης"
 
 msgid "Green - Enter: confirm the text and close"
-msgstr "Green - Πλήκτρο Enter: Επιβεβαίωση του κειμένου και κλείσιμο"
+msgstr "Green - Enter: Επιβεβαίωση του κειμένου και κλείσιμο"
 
 msgid "Help"
 msgstr "Help"
@@ -275,13 +276,13 @@ msgid "Numeric keypad for numbers"
 msgstr "Αριθμητικό πληκτρολόγιο για αριθμούς"
 
 msgid "OK - Edit the selected entry (same as BLUE) - or drop it while manually reordering"
-msgstr "OK - Επεξεργασία της επιλεγμένης εγγραφής (όπως το ΜΠΛΕ) - ή τοποθέτησή της κατά τη χειροκίνητη αναδιάταξη"
+msgstr "OK - Επεξεργασία της επιλεγμένης εγγραφής (όπως το BLUE) - ή τοποθέτησή της κατά τη χειροκίνητη αναδιάταξη"
 
 msgid "OK - Type the selected key / take the selected suggestion or history entry"
 msgstr "OK - Πληκτρολόγηση του επιλεγμένου πλήκτρου / επιλογή της επιλεγμένης πρότασης ή εγγραφής ιστορικού"
 
 msgid "OK / GREEN - accept, EXIT - cancel"
-msgstr "OK / ΠΡΑΣΙΝΟ - Αποδοχή, EXIT - Ακύρωση"
+msgstr "OK / GREEN - Αποδοχή, EXIT - Ακύρωση"
 
 msgid "Order stays fixed - useful for browsing by letter jump."
 msgstr "Η διάταξη παραμένει κλειδωμένη - Xρήσιμο για περιήγηση μέσω μετάβασης σε γράμμα."
@@ -308,10 +309,10 @@ msgid "Previous / Next - Switch between keyboard, suggestions and search history
 msgstr "Previous / Next - Εναλλαγή μεταξύ πληκτρολογίου, προτάσεων και ιστορικού αναζητήσεων"
 
 msgid "Red - Backspace / in the search history: delete the entry"
-msgstr "Κόκκινο - Backspace / στο ιστορικό αναζητήσεων: Διαγραφή της εγγραφής"
+msgstr "Red - Backspace / στο ιστορικό αναζητήσεων: Διαγραφή της εγγραφής"
 
 msgid "Red - Delete the selected entry"
-msgstr "Κόκκινο - Διαγραφή της επιλεγμένης εγγραφής"
+msgstr "Red - Διαγραφή της επιλεγμένης εγγραφής"
 
 msgid "Remember last search entry"
 msgstr "Απομνημόνευση τελευταίας εγγραφής αναζήτησης"
@@ -433,10 +434,10 @@ msgid "Virtual Keyboard"
 msgstr "Εικονικό πληκτρολόγιο"
 
 msgid "Yellow - AltGr"
-msgstr "Yellow - Πλήκτρο AltGr"
+msgstr "Yellow - AltGr"
 
 msgid "Yellow - Save all changes to disk"
-msgstr "Κίτρινο - Αποθήκευση όλων των αλλαγών στον δίσκο"
+msgstr "Yellow - Αποθήκευση όλων των αλλαγών στον δίσκο"
 
 msgid "Z-A"
 msgstr "Z-A"
