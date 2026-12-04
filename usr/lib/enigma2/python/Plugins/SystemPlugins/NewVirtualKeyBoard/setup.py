@@ -48,13 +48,28 @@ config.NewVirtualKeyBoard.updateonline = ConfigYesNo(default=True)
 # ---- image keyboard <-> this keyboard ------------------------------------------
 # Screens/VirtualKeyBoard.py becomes a symlink to this plugin's file; the
 # image's own file (.py, or only .pyo/.pyc) is kept as VirtualKeyBoard_backup.*
+# OE-A feed packages are compiled (python3-compileall) and have no .py, only
+# the .pyc next to it: then Screens/VirtualKeyBoard.pyc links to that one.
 
 SCREENS_DIR = '/usr/lib/enigma2/python/Screens/'
-KEYBOARD_LINK = SCREENS_DIR + 'VirtualKeyBoard.py'
+
+
+def keyboardExt():
+    # the plugin's keyboard module: .py, or only the .pyc of a feed package
+    if not os.path.exists(pluginPath('VirtualKeyBoard.py')) and os.path.exists(pluginPath('VirtualKeyBoard.pyc')):
+        return '.pyc'
+    return '.py'
+
+
+def keyboardLinks():
+    # this plugin's links in Screens/, also one that points to nothing after
+    # an update between a .py and a .pyc package
+    return [SCREENS_DIR + 'VirtualKeyBoard' + ext for ext in ('.py', '.pyc') if os.path.islink(SCREENS_DIR + 'VirtualKeyBoard' + ext)]
 
 
 def newKeyboardActive():
-    return os.path.islink(KEYBOARD_LINK)
+    link = SCREENS_DIR + 'VirtualKeyBoard' + keyboardExt()
+    return os.path.islink(link) and os.path.exists(link)
 
 
 def switchKeyboard(useNew):
@@ -63,6 +78,9 @@ def switchKeyboard(useNew):
     if useNew:
         if newKeyboardActive():
             return True
+        # a dangling link is not the image's file: away with it, the backup stays
+        for link in keyboardLinks():
+            os.remove(link)
         for ext in ('.py', '.pyo', '.pyc'):
             image = SCREENS_DIR + 'VirtualKeyBoard' + ext
             if os.path.exists(image):
@@ -72,14 +90,17 @@ def switchKeyboard(useNew):
         for ext in ('.pyo', '.pyc'):
             if os.path.exists(SCREENS_DIR + 'VirtualKeyBoard' + ext):
                 os.remove(SCREENS_DIR + 'VirtualKeyBoard' + ext)
-        os.symlink(pluginPath('VirtualKeyBoard.py'), KEYBOARD_LINK)
+        ext = keyboardExt()
+        os.symlink(pluginPath('VirtualKeyBoard' + ext), SCREENS_DIR + 'VirtualKeyBoard' + ext)
         return True
-    if not newKeyboardActive():
+    links = keyboardLinks()
+    if not links:
         return True
     for ext in ('.py', '.pyo', '.pyc'):
         backup = SCREENS_DIR + 'VirtualKeyBoard_backup' + ext
         if os.path.exists(backup):
-            os.remove(KEYBOARD_LINK)
+            for link in links:
+                os.remove(link)
             os.rename(backup, SCREENS_DIR + 'VirtualKeyBoard' + ext)
             return True
     return False

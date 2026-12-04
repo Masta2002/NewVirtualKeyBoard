@@ -1170,16 +1170,36 @@ section('keyboard switch (symlink)')
 if hasattr(os, 'symlink') and os.name != 'nt':
     screens = os.path.join(TMP, 'Screens') + os.sep
     os.mkdir(screens)
-    setupmod.SCREENS_DIR, setupmod.KEYBOARD_LINK = screens, screens + 'VirtualKeyBoard.py'
-    with open(screens + 'VirtualKeyBoard.py', 'w') as f:
+    setupmod.SCREENS_DIR = screens
+    pyLink, pycLink = screens + 'VirtualKeyBoard.py', screens + 'VirtualKeyBoard.pyc'
+    with open(pyLink, 'w') as f:
         f.write('# image\n')
-    with open(screens + 'VirtualKeyBoard.pyc', 'w') as f:
+    with open(pycLink, 'w') as f:
         f.write('x')
-    check('switch to the new keyboard', setupmod.switchKeyboard(True) and os.path.islink(setupmod.KEYBOARD_LINK) and os.path.exists(screens + 'VirtualKeyBoard_backup.py') and not os.path.exists(screens + 'VirtualKeyBoard.pyc'))
-    check('and back', setupmod.switchKeyboard(False) and not os.path.islink(setupmod.KEYBOARD_LINK) and readText(screens + 'VirtualKeyBoard.py') == '# image\n')
+    check('switch to the new keyboard', setupmod.switchKeyboard(True) and os.path.islink(pyLink) and os.path.exists(screens + 'VirtualKeyBoard_backup.py') and not os.path.exists(pycLink))
+    check('and back', setupmod.switchKeyboard(False) and not os.path.islink(pyLink) and readText(pyLink) == '# image\n')
     setupmod.switchKeyboard(True)
     os.remove(screens + 'VirtualKeyBoard_backup.py')
-    check('no backup: the new keyboard stays (False)', setupmod.switchKeyboard(False) is False and os.path.islink(setupmod.KEYBOARD_LINK))
+    check('no backup: the new keyboard stays (False)', setupmod.switchKeyboard(False) is False and os.path.islink(pyLink))
+    # OE-A feed package: compiled, only VirtualKeyBoard.pyc in the plugin folder
+    os.remove(pyLink)
+    feedPlugin = os.path.join(TMP, 'feedplugin')
+    os.mkdir(feedPlugin)
+    with open(os.path.join(feedPlugin, 'VirtualKeyBoard.pyc'), 'w') as f:
+        f.write('nvk')
+    realPluginPath, setupmod.pluginPath = setupmod.pluginPath, lambda *parts: os.path.join(feedPlugin, *parts)
+    # update from a .py package with the keyboard active: image .pyc in the
+    # backup, the old link points to a .py the feed package doesn't have
+    with open(screens + 'VirtualKeyBoard_backup.pyc', 'w') as f:
+        f.write('image')
+    os.symlink(os.path.join(feedPlugin, 'VirtualKeyBoard.py'), pyLink)
+    check('.pyc package: keyboard module is the .pyc', setupmod.keyboardExt() == '.pyc')
+    check('.pyc package: dangling .py link is not active', not setupmod.newKeyboardActive())
+    check('.pyc package: switch links Screens/VirtualKeyBoard.pyc, dangling .py link gone, backup kept',
+          setupmod.switchKeyboard(True) and os.path.islink(pycLink) and readText(pycLink) == 'nvk' and not os.path.lexists(pyLink)
+          and readText(screens + 'VirtualKeyBoard_backup.pyc') == 'image' and setupmod.newKeyboardActive())
+    check('.pyc package: and back to the image .pyc', setupmod.switchKeyboard(False) and not os.path.islink(pycLink) and readText(pycLink) == 'image' and not setupmod.newKeyboardActive())
+    setupmod.pluginPath = realPluginPath
 else:
     print('     (skipped: no symlinks here)')
 
@@ -1247,6 +1267,9 @@ if canLink:
         f.write(postinst.replace('/usr/lib', fakeRoot + '/usr/lib').replace('/etc/enigma2', fakeRoot + '/etc/enigma2'))
     with io.open(os.path.join(fakeScreens, 'VirtualKeyBoard.pyc'), 'wb') as f:
         f.write(b'image')
+    fakePlugin = os.path.join(fakeRoot, 'usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard')
+    with io.open(os.path.join(fakePlugin, 'VirtualKeyBoard.py'), 'wb') as f:
+        f.write(b'nvk')
 
     def runPostinst(env=None):
         with open(os.devnull, 'w') as null:
@@ -1263,6 +1286,32 @@ if canLink:
           and readBytes(os.path.join(fakeScreens, 'VirtualKeyBoard_backup.pyc')) == b'image')
     check('postinst again: backup kept', runPostinst() and readBytes(os.path.join(fakeScreens, 'VirtualKeyBoard_backup.pyc')) == b'image')
     check('postinst with the keyboard already active says so', b'is active' in subprocess.check_output(['sh', script]))
+    # update to the compiled OE-A feed package: only the .pyc, the old .py link points to nothing
+    os.remove(os.path.join(fakePlugin, 'VirtualKeyBoard.py'))
+    with io.open(os.path.join(fakePlugin, 'VirtualKeyBoard.pyc'), 'wb') as f:
+        f.write(b'nvk')
+    pycLink = os.path.join(fakeScreens, 'VirtualKeyBoard.pyc')
+    out = subprocess.check_output(['sh', script])
+    check('postinst .py -> .pyc package: Screens/VirtualKeyBoard.pyc links the plugin .pyc, old link gone, backup kept',
+          os.path.islink(pycLink) and readBytes(pycLink) == b'nvk' and not os.path.lexists(os.path.join(fakeScreens, 'VirtualKeyBoard.py'))
+          and readBytes(os.path.join(fakeScreens, 'VirtualKeyBoard_backup.pyc')) == b'image' and b'is active' in out, out)
+    # back to the .py package (installer.sh after the feed package): .py link again
+    os.remove(os.path.join(fakePlugin, 'VirtualKeyBoard.pyc'))
+    with io.open(os.path.join(fakePlugin, 'VirtualKeyBoard.py'), 'wb') as f:
+        f.write(b'nvk')
+    check('postinst .pyc -> .py package: .py link again, .pyc link gone',
+          runPostinst() and not os.path.lexists(pycLink) and readBytes(os.path.join(fakeScreens, 'VirtualKeyBoard_backup.pyc')) == b'image')
+    prermScript = os.path.join(fakeRoot, 'prerm')
+    with io.open(prermScript, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(prerm.replace('/usr/lib', fakeRoot + '/usr/lib'))
+    with open(os.devnull, 'w') as null:
+        subprocess.call(['sh', prermScript, 'upgrade'], stdout=null)
+        check('prerm on an upgrade keeps the link', os.path.islink(os.path.join(fakeScreens, 'VirtualKeyBoard.py')))
+        os.remove(os.path.join(fakeScreens, 'VirtualKeyBoard.py'))
+        os.symlink(os.path.join(fakePlugin, 'VirtualKeyBoard.pyc'), pycLink)
+        subprocess.call(['sh', prermScript, 'remove'], stdout=null)
+    check('prerm on remove: .pyc link gone, image .pyc back',
+          not os.path.islink(pycLink) and readBytes(pycLink) == b'image' and not os.path.exists(os.path.join(fakeScreens, 'VirtualKeyBoard_backup.pyc')))
 else:
     print('     (postinst run skipped: no symlinks or sh here)')
 shutil.rmtree(fakeRoot, ignore_errors=True)

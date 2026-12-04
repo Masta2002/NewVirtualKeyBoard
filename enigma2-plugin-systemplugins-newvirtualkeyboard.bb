@@ -11,6 +11,12 @@ S = "${WORKDIR}/git"
 # pure Python + images, nothing to build (no distutils/setup.py any more)
 inherit gittag allarch
 
+# OE-A: the .py files are compiled to .pyc next to them and go to ${PN}-src,
+# which the feed doesn't ship - the package has the .pyc only (the scripts
+# below link Screens/VirtualKeyBoard.pyc then). Layers without this file
+# (OpenPLi) build the plain .py package.
+include conf/python/python3-compileall.inc
+
 # the version comes from the release tag (v13.10 -> 13.10-git<commits>+<hash>);
 # gittag (OE-A, OpenPLi) runs "git describe --tags", so the plain tags of the
 # GitHub releases count, also for commits after a tag
@@ -24,7 +30,7 @@ do_compile[noexec] = "1"
 
 do_install() {
 	install -d ${D}${libdir}/enigma2/python/Plugins/SystemPlugins
-	cp -r ${S}/usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard ${D}${libdir}/enigma2/python/Plugins/SystemPlugins/
+	cp -r --no-preserve=ownership ${S}/usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard ${D}${libdir}/enigma2/python/Plugins/SystemPlugins/
 	# translation sources stay in the repo, the box needs the .mo files only
 	rm -f ${D}${PLUGINDIR}/locale/*.pot ${D}${PLUGINDIR}/locale/updateallpo.sh ${D}${PLUGINDIR}/locale/*/LC_MESSAGES/*.po
 }
@@ -43,9 +49,27 @@ P=/usr/lib/enigma2/python/Plugins/SystemPlugins/NewVirtualKeyBoard
 S=/usr/lib/enigma2/python/Screens
 # leftovers of versions installed with installer.sh before 13.9
 rm -rf $P/language $P/language_config.py* $P/compat.py* $P/skins/NewVirtualKeyBoard*.py* $P/skins/__init__.py* $P/skins/icons/vk
-# the new keyboard was selected before (settings restored after a new image
-# or a reinstall): replace the image keyboard again, like the setup does
-if grep -q '^config.NewVirtualKeyBoard.textinput=NewVirtualKeyBoard$' /etc/enigma2/settings 2>/dev/null && [ ! -L $S/VirtualKeyBoard.py ]; then
+# the keyboard module: .py, or only the .pyc (OE-A feed packages are compiled
+# and have no .py) - Screens/VirtualKeyBoard.<same> links to it
+E=py
+[ ! -e $P/VirtualKeyBoard.py ] && [ -e $P/VirtualKeyBoard.pyc ] && E=pyc
+# a link of the version before that points to nothing now (update between a
+# .py and a .pyc package): away with it, the new keyboard stays active
+A=
+for e in py pyc; do
+	if [ -L $S/VirtualKeyBoard.$e ]; then
+		A=1
+		if [ $e != $E ] || [ ! -e $S/VirtualKeyBoard.$e ]; then
+			rm -f $S/VirtualKeyBoard.$e
+		fi
+	fi
+done
+if [ -L $S/VirtualKeyBoard.$E ]; then
+	echo "NewVirtualKeyBoard installed - the new keyboard is active, restart enigma2"
+# the new keyboard was active (link replaced above) or selected before
+# (settings restored after a new image or a reinstall): replace the image
+# keyboard again, like the setup does
+elif [ -n "$A" ] || grep -q '^config.NewVirtualKeyBoard.textinput=NewVirtualKeyBoard$' /etc/enigma2/settings 2>/dev/null; then
 	for e in py pyo pyc; do
 		if [ -e $S/VirtualKeyBoard.$e ]; then
 			mv -f $S/VirtualKeyBoard.$e $S/VirtualKeyBoard_backup.$e
@@ -53,17 +77,19 @@ if grep -q '^config.NewVirtualKeyBoard.textinput=NewVirtualKeyBoard$' /etc/enigm
 		fi
 	done
 	rm -f $S/VirtualKeyBoard.pyo $S/VirtualKeyBoard.pyc
-	ln -s $P/VirtualKeyBoard.py $S/VirtualKeyBoard.py
-	echo "NewVirtualKeyBoard installed - the new keyboard is selected (as in the saved settings), restart enigma2"
-elif [ -L $S/VirtualKeyBoard.py ]; then
-	echo "NewVirtualKeyBoard installed - the new keyboard is active, restart enigma2"
+	ln -s $P/VirtualKeyBoard.$E $S/VirtualKeyBoard.$E
+	if [ -n "$A" ]; then
+		echo "NewVirtualKeyBoard installed - the new keyboard is active, restart enigma2"
+	else
+		echo "NewVirtualKeyBoard installed - the new keyboard is selected (as in the saved settings), restart enigma2"
+	fi
 else
 	echo "NewVirtualKeyBoard installed - restart enigma2 and select the new keyboard in Menu > System > NewVirtualKeyBoard setup"
 fi
 exit 0
 }
 
-# the plugin can replace Screens/VirtualKeyBoard.py by a symlink into its
+# the plugin can replace Screens/VirtualKeyBoard.py (.pyc) by a symlink into its
 # folder - put the image's keyboard back before the folder is removed, or
 # enigma2 fails to import Screens.VirtualKeyBoard (same script as
 # CI/prerm.sh, only an upgrade keeps the keyboard replacement)
@@ -73,8 +99,14 @@ case "$1" in
 	upgrade|failed-upgrade) exit 0 ;;
 esac
 S=$D/usr/lib/enigma2/python/Screens
-if [ -L $S/VirtualKeyBoard.py ]; then
-	rm -f $S/VirtualKeyBoard.py
+A=
+for e in py pyc; do
+	if [ -L $S/VirtualKeyBoard.$e ]; then
+		rm -f $S/VirtualKeyBoard.$e
+		A=1
+	fi
+done
+if [ -n "$A" ]; then
 	for e in py pyo pyc; do
 		if [ -e $S/VirtualKeyBoard_backup.$e ]; then
 			mv $S/VirtualKeyBoard_backup.$e $S/VirtualKeyBoard.$e

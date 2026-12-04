@@ -1,12 +1,12 @@
 #!/bin/sh
 ##setup command=wget https://raw.githubusercontent.com/oe-mirrors/NewVirtualKeyBoard/main/installer.sh -O - | /bin/sh
 ###########
-version="15.02"
+version="15.03"
 description="
 What is NEW :
-- search history editor: status line and colour button labels can use two
-  lines, long translations fit
-- Greek translation updated, thanks giorbak
+- works as a compiled OE-A feed package (.pyc only, no .py files)
+- the new keyboard stays active when switching between this installer and
+  the feed package
 Older changes: github.com/oe-mirrors/NewVirtualKeyBoard/releases
 "
 
@@ -27,7 +27,7 @@ if ! wget -q "https://github.com/oe-mirrors/NewVirtualKeyBoard/archive/refs/head
 	exit 1
 fi
 
-# No full wipe: Screens/VirtualKeyBoard.py may be a symlink into the plugin
+# No full wipe: Screens/VirtualKeyBoard.py(c) may be a symlink into the plugin
 # folder and skins/kle/ holds the user's downloaded layouts. Remove only what
 # 13.9 dropped and stale compiled files.
 rm -rf "$PLUGINPATH/language" "$PLUGINPATH"/language_config.py* "$PLUGINPATH"/compat.py* \
@@ -72,7 +72,7 @@ echo
 echo "###########################################################################"
 bannerLine "NewVirtualKeyBoard $version installed successfully"
 bannerLine ""
-if [ -L /usr/lib/enigma2/python/Screens/VirtualKeyBoard.py ]; then
+if [ -L /usr/lib/enigma2/python/Screens/VirtualKeyBoard.py ] || [ -L /usr/lib/enigma2/python/Screens/VirtualKeyBoard.pyc ]; then
 	bannerLine "The new keyboard is active."
 else
 	bannerLine "To use it: Menu > System > NewVirtualKeyBoard setup"
